@@ -1,51 +1,102 @@
 {
-  "schema": "global-freebie-radar/dead-offers/1",
-  "checked_at": "2026-12-25",
-  "dead_offers": [
-    {
-      "id": "mistral-free-tier",
-      "name": "Mistral La Plateforme free/Experiment tier (as originally launched)",
-      "provider": "Mistral AI",
-      "category": "AI & APIs",
-      "regions": [
-        "EU",
-        "GLOBAL"
-      ],
-      "url": "https://console.mistral.ai/",
-      "http_status": 200,
-      "checked_at": "2026-12-25",
-      "status": "dead_or_changed",
-      "notes": "Original free-tier terms changed (plans, rate limits and data-use conditions). Do not promise a no-card free API from old guides; verify current plan terms in the console."
+ "schema": "global-freebie-radar/dead-offers/1",
+ "checked_at": "2026-12-25",
+ "dead_offers": [
+  {
+   "id": "mistral-free-tier",
+   "name": "Mistral La Plateforme free/Experiment tier (as originally launched)",
+   "provider": "Mistral AI",
+   "category": "AI & APIs",
+   "regions": [
+    "EU",
+    "GLOBAL"
+   ],
+   "url": "https://console.mistral.ai/",
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "status": "dead_or_changed",
+   "notes": "Original free-tier terms changed (plans, rate limits and data-use conditions). Do not promise a no-card free API from old guides; verify current plan terms in the console.",
+   "i18n": {
+    "zh": {
+     "name": "Mistral La Plateforme 免费/Experiment 层级（最初推出时）",
+     "notes": "原免费层级条款已变更（计划、速率限制和数据使用条件）。不要依据旧指南承诺免卡免费 API；请在控制台确认当前计划条款。",
+     "value": ""
     },
-    {
-      "id": "github-models",
-      "name": "GitHub Models marketplace playground",
-      "provider": "GitHub",
-      "category": "AI & APIs",
-      "regions": [
-        "GLOBAL",
-        "US"
-      ],
-      "url": "https://github.com/marketplace/models",
-      "http_status": 404,
-      "checked_at": "2026-12-25",
-      "status": "dead_or_changed",
-      "notes": "Marketplace Models URL returned HTTP 404 on check date; the free playground route from older guides no longer resolves there. Verify any successor before linking."
+    "ja": {
+     "name": "Mistral La Plateforme 無料／Experiment枠（当初の形）",
+     "notes": "当初の無料枠条件は変更されました（プラン、レート制限、データ利用条件）。古いガイドの「カード不要の無料API」を鵜呑みにせず、コンソールで現在のプラン条件を確認してください。",
+     "value": "終了・条件変更済み"
     },
-    {
-      "id": "huggingface-inference-free",
-      "name": "Hugging Face free Inference API credits (old allowance)",
-      "provider": "Hugging Face",
-      "category": "AI & APIs",
-      "regions": [
-        "GLOBAL",
-        "EU"
-      ],
-      "url": "https://huggingface.co/pricing",
-      "http_status": 200,
-      "checked_at": "2026-12-25",
-      "status": "dead_or_changed",
-      "notes": "Free inference credit allowance was sharply reduced versus older guides, with paid plans pushed instead. Treat old 'free HF inference' claims as stale; check current pricing page."
+    "ru": {
+     "name": "Бесплатный тариф Experiment в Mistral La Plateforme (в исходном виде)",
+     "notes": "Исходные условия бесплатного тарифа изменились: тарифы, лимиты запросов и условия использования данных. Не обещайте бесплатный API без карты по старым гайдам; проверяйте текущие условия тарифа в консоли.",
+     "value": "Закрыто или изменено"
     }
-  ]
+   }
+  },
+  {
+   "id": "github-models",
+   "name": "GitHub Models marketplace playground",
+   "provider": "GitHub",
+   "category": "AI & APIs",
+   "regions": [
+    "GLOBAL",
+    "US"
+   ],
+   "url": "https://github.com/marketplace/models",
+   "http_status": 404,
+   "checked_at": "2026-12-25",
+   "status": "dead_or_changed",
+   "notes": "Marketplace Models URL returned HTTP 404 on check date; the free playground route from older guides no longer resolves there. Verify any successor before linking.",
+   "i18n": {
+    "zh": {
+     "name": "GitHub Models 市场体验场",
+     "notes": "检查日市场 Models 链接返回 HTTP 404；旧指南中的免费体验入口已无法在该处打开。链接前请确认替代入口。",
+     "value": ""
+    },
+    "ja": {
+     "name": "GitHub Models マーケットプレイス・プレイグラウンド",
+     "notes": "確認日にMarketplace ModelsのURLがHTTP 404でした。古いガイドの無料プレイグラウンド経路はそこでは開けません。リンク前に後継を確認してください。",
+     "value": "終了・変更済み"
+    },
+    "ru": {
+     "name": "Песочница маркетплейса GitHub Models",
+     "notes": "URL маркетплейса Models на дату проверки вернул HTTP 404; бесплатный путь в песочницу из старых гайдов там больше не открывается. Проверяйте преемника, прежде чем давать ссылку.",
+     "value": "Закрыто или изменено"
+    }
+   }
+  },
+  {
+   "id": "huggingface-inference-free",
+   "name": "Hugging Face free Inference API credits (old allowance)",
+   "provider": "Hugging Face",
+   "category": "AI & APIs",
+   "regions": [
+    "GLOBAL",
+    "EU"
+   ],
+   "url": "https://huggingface.co/pricing",
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "status": "dead_or_changed",
+   "notes": "Free inference credit allowance was sharply reduced versus older guides, with paid plans pushed instead. Treat old 'free HF inference' claims as stale; check current pricing page.",
+   "i18n": {
+    "zh": {
+     "name": "Hugging Face 免费 Inference API 额度（旧额度）",
+     "notes": "与旧指南相比，免费推理额度已大幅削减，转为推付费计划。旧的“免费 HF 推理”说法已过时；请查看当前定价页。",
+     "value": ""
+    },
+    "ja": {
+     "name": "Hugging Face 無料Inference APIクレジット（旧枠）",
+     "notes": "無料推論クレジット枠は古いガイドより大幅に縮小され、有料プランが前面に出ています。古い「無料HF推論」の主張は古いものとして扱い、現在の料金ページを確認してください。",
+     "value": "終了・大幅縮小済み"
+    },
+    "ru": {
+     "name": "Бесплатные кредиты Hugging Face Inference API (старый лимит)",
+     "notes": "Лимит бесплатных кредитов на инференс резко сократили по сравнению со старыми гайдами, вместо этого продвигают платные тарифы. Считайте старые заявления о бесплатном инференсе HF устаревшими; проверяйте текущую страницу цен.",
+     "value": "Закрыто или изменено"
+    }
+   }
+  }
+ ]
 }
