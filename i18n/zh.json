@@ -35,5 +35,49 @@
   "window_days": "天领取窗口",
   "dead_note": "留档是为了让旧攻略不再把人引向失效入口。链接前请核实替代方案。",
   "footer": "注册前请在官方页面核实条款。免费套餐可能随时变更。",
-  "agent_prompt": "帮我核查这个免费优惠。打开官方链接，确认免费套餐仍存在，并报告：具体限额、是否需要绑卡、是否需要实名、地区限制、过期或领取窗口、最安全的领取步骤。不要替我注册、付款或提交凭据。"
+  "agent_prompt": "帮我核查这个免费优惠。打开官方链接，确认免费套餐仍存在，并报告：具体限额、是否需要绑卡、是否需要实名、地区限制、过期或领取窗口、最安全的领取步骤。不要替我注册、付款或提交凭据。",
+  "kicker": "只用官方链接 · 标明绑卡/实名 · 失效优惠留档",
+  "offers_word": "条优惠",
+  "data_label": "数据",
+  "tier_word": "等级",
+  "col_offer": "优惠",
+  "col_cat_region": "类别 / 地区",
+  "col_notes": "备注",
+  "status_dead": "已失效或已变更",
+  "categories": {
+    "AI & APIs": "AI 与 API",
+    "Cloud & Servers": "云与服务器",
+    "Dev Tools": "开发工具",
+    "SaaS & Productivity": "SaaS 与效率",
+    "Domains & Email": "域名与邮箱",
+    "Courses & Certs": "课程与证书",
+    "Games & Media": "游戏与媒体",
+    "Design & Video": "设计与视频",
+    "Education / Student": "教育 / 学生",
+    "Creator Perks": "创作者福利"
+  },
+  "regions": {
+    "GLOBAL": "全球",
+    "US": "美国",
+    "EU": "欧洲",
+    "CN": "中国",
+    "JP": "日本",
+    "RU_CIS": "俄罗斯 / 独联体",
+    "MEA": "中东与非洲",
+    "LATAM": "拉丁美洲"
+  },
+  "types": {
+    "free_forever": "永久免费",
+    "free_tier": "免费套餐",
+    "credits": "额度",
+    "free_trial": "免费试用",
+    "free_content": "免费内容",
+    "revenue_share": "收入分成"
+  },
+  "tiers": {
+    "S": "S 级 — 最佳",
+    "A": "A 级 — 强",
+    "B": "B 级 — 有条件",
+    "C": "C 级 — 收入分成"
+  }
 }
