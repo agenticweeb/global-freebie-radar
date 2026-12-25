@@ -35,5 +35,49 @@
   "window_days": "day claim window",
   "dead_note": "Kept so old guides stop sending people to dead doors. Verify successors before linking.",
   "footer": "Verify terms on the official page before you sign up. Free tiers change without notice.",
-  "agent_prompt": "Research this free offer for me. Open the official URL, confirm the free tier still exists, and report: exact limits, card required?, KYC/identity required?, region restrictions, expiry or claim window, and the safest claim steps. Do not sign up, pay, or submit credentials on my behalf."
+  "agent_prompt": "Research this free offer for me. Open the official URL, confirm the free tier still exists, and report: exact limits, card required?, KYC/identity required?, region restrictions, expiry or claim window, and the safest claim steps. Do not sign up, pay, or submit credentials on my behalf.",
+  "kicker": "Official links only · Card/KYC labeled · Dead offers on record",
+  "offers_word": "offers",
+  "data_label": "Data",
+  "tier_word": "Tier",
+  "col_offer": "Offer",
+  "col_cat_region": "Category / Region",
+  "col_notes": "Notes",
+  "status_dead": "Dead or changed",
+  "categories": {
+    "AI & APIs": "AI & APIs",
+    "Cloud & Servers": "Cloud & Servers",
+    "Dev Tools": "Dev Tools",
+    "SaaS & Productivity": "SaaS & Productivity",
+    "Domains & Email": "Domains & Email",
+    "Courses & Certs": "Courses & Certs",
+    "Games & Media": "Games & Media",
+    "Design & Video": "Design & Video",
+    "Education / Student": "Education / Student",
+    "Creator Perks": "Creator Perks"
+  },
+  "regions": {
+    "GLOBAL": "Global",
+    "US": "United States",
+    "EU": "Europe",
+    "CN": "China",
+    "JP": "Japan",
+    "RU_CIS": "Russia / CIS",
+    "MEA": "Middle East & Africa",
+    "LATAM": "Latin America"
+  },
+  "types": {
+    "free_forever": "Free forever",
+    "free_tier": "Free tier",
+    "credits": "Credits",
+    "free_trial": "Free trial",
+    "free_content": "Free content",
+    "revenue_share": "Revenue share"
+  },
+  "tiers": {
+    "S": "Tier S — best",
+    "A": "Tier A — strong",
+    "B": "Tier B — conditional",
+    "C": "Tier C — revenue share"
+  }
 }
