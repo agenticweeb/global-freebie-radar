@@ -17,7 +17,12 @@ def digest(src):
 class Argos:
     """Offline Argos Translate. CI installs argostranslate + language packs."""
     def __init__(self):
-        os.environ.setdefault("TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD", "1")  # Argos packs predate torch 2.6 default
+        try:  # Argos/Stanza packs predate torch 2.6 weights_only default
+            import torch
+            _load = torch.load
+            torch.load = lambda *a, **k: _load(*a, **{**k, "weights_only": False})
+        except Exception:
+            pass
         import argostranslate.package, argostranslate.translate
         self.pkg, self.tr = argostranslate.package, argostranslate.translate
         self.ready = set()
