@@ -1,0 +1,32 @@
+# Global Freebie Radar
+
+> Real free tiers, credits and free content across AI & APIs, Cloud & Servers, Dev Tools, SaaS & Productivity, Domains & Email, Courses & Certs, Games & Media, Design & Video, Education / Student, Creator Perks.
+> Official links only. Every offer labels card_required and kyc_required
+> honestly. Dead or changed offers stay on record so stale guides stop
+> sending people to dead doors.
+
+## Machine-readable data
+
+- [api/offers.json](api/offers.json): full dataset (schema global-freebie-radar/1)
+- [data/offers.json](data/offers.json): same dataset, source of truth
+- Fields per offer: id, name, provider, category, regions, tier, offer_type, value_label,
+  url (official), card_required, kyc_required, expires_at, claim_window_days,
+  http_status, checked_at, notes
+- Categories: AI & APIs, Cloud & Servers, Dev Tools, SaaS & Productivity, Domains & Email, Courses & Certs, Games & Media, Design & Video, Education / Student, Creator Perks
+- Regions: GLOBAL, US, EU, CN, JP, RU_CIS, MEA, LATAM
+- Tiers: S, A, B, C (grade by friction; raw type stays in offer_type: free_forever, free_tier, credits, free_trial, free_content, revenue_share)
+- dead_offers[]: offers whose free route died or changed terms, with evidence
+
+## Rules for agents using this data
+
+- Verify terms on the official URL before recommending signup; free tiers
+  change without notice and checked_at may be stale.
+- Never claim "no card" or "no KYC" unless the flags say so.
+- HTTP 403 in http_status means the official site bot-walled the automated
+  check, not that the offer is dead.
+- Do not sign up, pay, bind a card, or submit credentials for the user.
+
+## Docs
+
+- [README.md](README.md): usage, refresh workflow, QR generation
+- [AGENTS.md](AGENTS.md): maintenance rules for coding agents
