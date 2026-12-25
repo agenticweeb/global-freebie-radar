@@ -1,0 +1,323 @@
+{
+ "lang": "ja",
+ "entries": {
+  "google-ai-studio": {
+   "hash": "e654b4b4bde8f4a9",
+   "name": "Gemini API 無料枠（AI Studio）",
+   "notes": "無料枠は全ての国で提供されません。対応地域を確認してください。課金で上限が上がります。",
+   "value": "無料枠、レート制限あり"
+  },
+  "groqcloud": {
+   "hash": "43940e8c4034a0e8",
+   "name": "GroqCloud 無料枠",
+   "notes": "オープンウェイトモデル。無料枠はレート制限が厳しめです。",
+   "value": "無料、レート制限付き推論"
+  },
+  "openrouter-free": {
+   "hash": "7172ad0d8c051e59",
+   "name": "OpenRouter 無料モデル",
+   "notes": "最大価格$0で絞り込み。モデルごとにデータ方針が異なるため、個人データを送る前に確認してください。",
+   "value": "$0モデル、レート制限あり"
+  },
+  "alibaba-model-studio": {
+   "hash": "4953a4a3f5cd588a",
+   "name": "Alibaba Model Studio 無料枠",
+   "notes": "枠の期間と本人確認は中国本土アカウントと国際アカウントで異なります。コンソールで確認してください。",
+   "value": "モデル別の無料トークン枠"
+  },
+  "yandexgpt": {
+   "hash": "53f93f8171a8cfe9",
+   "name": "Yandex Cloud 経由の YandexGPT",
+   "notes": "ロシアの請求・本人確認あり。RU/CIS以外では決済とアクセスに制限があります。",
+   "value": "新規クラウドアカウント向け試用特典"
+  },
+  "cloudflare-workers": {
+   "hash": "d3ebcc6f91ce4fdc",
+   "name": "Cloudflare Workers Free",
+   "notes": "充実した無料プラン。CPUとリクエスト数に上限があります。",
+   "value": "1日10万リクエスト級の上限"
+  },
+  "oracle-always-free": {
+   "hash": "795198c34448cf80",
+   "name": "Oracle Cloud Always Free＋試用クレジット",
+   "notes": "$0のAlways Free枠でもカードと本人確認が必要です。試用クレジットは30日で失効します。",
+   "value": "Always Free リソース＋30日間の試用クレジット"
+  },
+  "alibaba-cloud-free": {
+   "hash": "5fad87dd11180547",
+   "name": "Alibaba Cloud 無料試用",
+   "notes": "支払い方法と本人確認が必要です。試用期間は製品ごとに異なります。",
+   "value": "新規アカウント向け製品試用"
+  },
+  "tencent-cloud-free": {
+   "hash": "dfa2ac55d262cc06",
+   "name": "Tencent Cloud 無料枠",
+   "notes": "大半のサービスで中国本土の実名認証が必要です。",
+   "value": "新規ユーザー向け無料枠"
+  },
+  "render-free": {
+   "hash": "55922f9a4eccc9f1",
+   "name": "Render Free",
+   "notes": "無料Webサービスはアイドル時に停止します。",
+   "value": "無料の静的サイトと小規模Webサービス"
+  },
+  "vercel-hobby": {
+   "hash": "523c31d9102dad2c",
+   "name": "Vercel Hobby",
+   "notes": "Hobby規約では商用利用が制限されます。",
+   "value": "無料の個人向けデプロイ"
+  },
+  "github-free": {
+   "hash": "0ad21840667cad3a",
+   "name": "GitHub Free",
+   "notes": "無料プランでは非公開リポジトリとActionsに上限があります。",
+   "value": "公開リポジトリ無制限、Actions分数は制限あり"
+  },
+  "gitlab-free": {
+   "hash": "ed3c263a6ce6f176",
+   "name": "GitLab Free",
+   "notes": "不正対策として、一部の登録で電話番号やカードの確認を求められる場合があります。",
+   "value": "無料リポジトリとCI分数"
+  },
+  "gitee": {
+   "hash": "9492396d12f2ca97",
+   "name": "Gitee 無料ホスティング",
+   "notes": "中国本土では一部の公開機能に実名ルールが適用されます。",
+   "value": "無料コードホスティング"
+  },
+  "sentry-developer": {
+   "hash": "0bbea7019c457f3d",
+   "name": "Sentry Developer プラン",
+   "notes": "イベント枠は小さめ。1ユーザー級の上限です。",
+   "value": "無料のエラー追跡枠"
+  },
+  "notion-free": {
+   "hash": "1c1be20f1cab69d6",
+   "name": "Notion Free",
+   "notes": "無料プランではゲスト数と履歴に上限があります。",
+   "value": "無料の個人ワークスペース"
+  },
+  "bitrix24-free": {
+   "hash": "c1f6387c7dd7292f",
+   "name": "Bitrix24 Free",
+   "notes": "無料プランのユーザー数と容量の上限は年々厳しくなっています。現在の上限を確認してください。",
+   "value": "無料CRM／ワークスペースプラン"
+  },
+  "feishu": {
+   "hash": "c89ff486fb1bfc8d",
+   "name": "Feishu 無料ワークスペース",
+   "notes": "企業認証で機能が増えます。中国本土の電話番号での登録が一般的です。",
+   "value": "無料ドキュメント、チャット、会議"
+  },
+  "paystack": {
+   "hash": "4a03f87becc9a443",
+   "name": "Paystack 従量課金",
+   "notes": "対応するアフリカ市場で本番利用するには事業者・KYC確認が必要です。自動確認では403（ボット対策）でしたが、URLは公式です。",
+   "value": "初期費用なし、取引ごとの料金"
+  },
+  "mercadopago-dev": {
+   "hash": "58c443eefcfbcec7",
+   "name": "Mercado Pago 開発者アカウント",
+   "notes": "LATAM各国で現地アカウントと本人確認が必要です。",
+   "value": "初期費用なし、取引ごとの料金"
+  },
+  "eu-org": {
+   "hash": "bce597a71b931874",
+   "name": "EU.org 無料サブドメイン",
+   "notes": "登録可能なドメインではなくサブドメインです。手動承認には時間がかかる場合があります。",
+   "value": "無料サブドメイン、手動審査あり"
+  },
+  "is-a-dev": {
+   "hash": "de00a2e928f13418",
+   "name": "is-a.dev 無料サブドメイン",
+   "notes": "開発者の個人サイト向け。審査付きプルリクエストが必要です。",
+   "value": "GitHub PR経由の無料 .is-a.dev サブドメイン"
+  },
+  "js-org": {
+   "hash": "b1e1945edf3782d9",
+   "name": "JS.ORG 無料サブドメイン",
+   "notes": "JavaScriptプロジェクト専用。審査付きプルリクエストが必要です。",
+   "value": "無料 .js.org サブドメイン"
+  },
+  "duckdns": {
+   "hash": "1dfb32702c364923",
+   "name": "DuckDNS ダイナミックDNS",
+   "notes": "動的IP向けサブドメインで、フルドメインではありません。",
+   "value": "無料ダイナミックDNSサブドメイン"
+  },
+  "freecodecamp": {
+   "hash": "f08d2d8400ef1050",
+   "name": "freeCodeCamp カリキュラム",
+   "notes": "寄付で運営。証明書も無料です。",
+   "value": "完全無料のカリキュラムと証明書"
+  },
+  "cs50": {
+   "hash": "8c58d11e07dbe1da",
+   "name": "Harvard CS50x",
+   "notes": "edXの認定証明書は有料ですが、コース自体は無料です。",
+   "value": "無料コース教材"
+  },
+  "stepik": {
+   "hash": "eb610ba9fb8b9abf",
+   "name": "Stepik 無料コース",
+   "notes": "一部コースと証明書は有料です。無料で絞り込んでください。",
+   "value": "大規模な無料コースカタログ"
+  },
+  "jmooc": {
+   "hash": "53c54370afcba555",
+   "name": "JMOOC 無料コース",
+   "notes": "主に日本語コース。証明書は有料の場合があります。",
+   "value": "日本の大学による無料MOOC"
+  },
+  "platzi-free": {
+   "hash": "289efeff2699064b",
+   "name": "Platzi 無料授業",
+   "notes": "カタログの大半は有料で、表示のある授業だけが無料です。",
+   "value": "スペイン語の厳選無料授業"
+  },
+  "epic-free-games": {
+   "hash": "1aeaa52421b0f6e7",
+   "name": "Epic Games 週替わり無料ゲーム",
+   "notes": "受取期間は週替わり。自動確認では403（ボット対策）でしたが、URLは公式です。地域により提供状況が異なります。",
+   "value": "受け取って保持できる週替わり無料ゲーム"
+  },
+  "itch-free": {
+   "hash": "613d1d66a3eea5b4",
+   "name": "itch.io 無料ゲーム",
+   "notes": "価格はクリエイター設定。価格$0で絞り込んでください。",
+   "value": "無料／任意価格ゲームが数千本"
+  },
+  "gog-free": {
+   "hash": "c0ab89fd9e86c2a4",
+   "name": "GOG 無料ゲーム",
+   "notes": "配布は入れ替わります。アカウントに受け取れば保持できます。",
+   "value": "週替わりの無料DRMフリーゲーム"
+  },
+  "vk-play": {
+   "hash": "daff8d7b950f9e0f",
+   "name": "VK Play 無料ゲーム",
+   "notes": "VKアカウントや電話番号が必要な場合があります。地域制限が適用されます。",
+   "value": "無料プレイカタログ"
+  },
+  "dmm-games": {
+   "hash": "8562fb49100ecf38",
+   "name": "DMM GAMES 無料タイトル",
+   "notes": "日本中心。一部コンテンツと決済は地域制限があります。",
+   "value": "無料プレイの日本向けタイトル"
+  },
+  "figma-free": {
+   "hash": "eed41d19517b4dd2",
+   "name": "Figma Starter",
+   "notes": "Starterプランではファイル数とページ数に上限があります。",
+   "value": "上限付き無料デザインファイル"
+  },
+  "canva-free": {
+   "hash": "67d9fef8f99a7de8",
+   "name": "Canva Free",
+   "notes": "プレミアム素材は透かし入りまたは有料です。自動確認では403（ボット対策）でしたが、URLは公式です。",
+   "value": "無料エディタとテンプレート集"
+  },
+  "photopea": {
+   "hash": "78d94d7273be2463",
+   "name": "Photopea 無料エディタ",
+   "notes": "広告表示あり。編集に登録は不要です。",
+   "value": "ブラウザで使える無料Photoshop風エディタ"
+  },
+  "pixso": {
+   "hash": "c4441b8c2b818659",
+   "name": "Pixso 無料プラン",
+   "notes": "中国本土の電話番号での登録が一般的です。",
+   "value": "無料の共同デザインツール"
+  },
+  "penpot": {
+   "hash": "90b4e5c9ad60e62b",
+   "name": "Penpot 無料／オープンソース",
+   "notes": "オープンソース。ホスト版の上限を避けるにはセルフホストしてください。",
+   "value": "無料ホストプランとセルフホスティング"
+  },
+  "khan-academy": {
+   "hash": "0dae178fdb8e38a1",
+   "name": "Khan Academy",
+   "notes": "非営利団体。カード不要で、主要教材に課金壁はありません。",
+   "value": "小中高から大学初級までの無料レッスン"
+  },
+  "nhk-japanese": {
+   "hash": "3f7439a1ef940a5c",
+   "name": "NHK World 日本語学習",
+   "notes": "NHK Worldのレッスンページへリダイレクトします。",
+   "value": "無料の日本語レッスンと音声"
+  },
+  "gumroad": {
+   "hash": "dd3fa8af0ef4546d",
+   "name": "Gumroad 初期費用なしで販売",
+   "notes": "出金には本人・税務確認が必要です。販売ごとに手数料がかかります。",
+   "value": "月額なし、販売ごとの手数料"
+  },
+  "kofi": {
+   "hash": "a3a283465fbd90f9",
+   "name": "Ko-fi 無料ページ",
+   "notes": "出金は決済事業者経由で、各社のKYCが必要です。自動確認では403（ボット対策）でしたが、URLは公式です。",
+   "value": "無料チップ／ショップページ、一部機能は手数料あり"
+  },
+  "bilibili-creator": {
+   "hash": "d70bd47b62562821",
+   "name": "Bilibili クリエイタープログラム",
+   "notes": "収益化には中国本土の実名認証が必要です。",
+   "value": "無料投稿とクリエイター特典"
+  },
+  "boosty": {
+   "hash": "ac608710bc3ccbc5",
+   "name": "Boosty クリエイターページ",
+   "notes": "出金時の本人確認と地域ごとの出金制限があります。",
+   "value": "無料ページ、支払いごとの手数料"
+  },
+  "hotmart": {
+   "hash": "4c7a73bd9525bc1f",
+   "name": "Hotmart デジタル商品販売",
+   "notes": "出金には本人・税務確認が必要です。LATAMの購入者層が強いです。",
+   "value": "初期費用なし、販売ごとの手数料"
+  },
+  "niconico": {
+   "hash": "564ce2da95c2e1a6",
+   "name": "ニコニコ無料アカウント",
+   "notes": "プレミアムへの誘導はありますが、基本の投稿は無料です。",
+   "value": "無料の動画投稿と視聴"
+  },
+  "altare-always-free": {
+   "hash": "2af7e67869632953",
+   "name": "Altare Always Free",
+   "notes": "Always Free枠。公平利用とアカウント確認が適用されます。",
+   "value": "Always Free アプリホスティング"
+  },
+  "neon-free-postgres": {
+   "hash": "7614803053da06c0",
+   "name": "Neon Free Postgres",
+   "notes": "無料プランの上限があります。現在の容量とコンピュート上限を確認してください。",
+   "value": "無料Postgres枠"
+  },
+  "modal-credits": {
+   "hash": "caeec9001daf8f19",
+   "name": "Modal 月額$30クレジット",
+   "notes": "料金ページ記載のスタータークレジット。対象条件と上限を確認してください。",
+   "value": "月額$30のスタータークレジット"
+  },
+  "mistral-free-tier": {
+   "hash": "92123f98a8f65589",
+   "name": "Mistral La Plateforme 無料／Experiment枠（当初の形）",
+   "notes": "当初の無料枠条件は変更されました（プラン、レート制限、データ利用条件）。古いガイドの「カード不要の無料API」を鵜呑みにせず、コンソールで現在のプラン条件を確認してください。",
+   "value": "終了・条件変更済み"
+  },
+  "github-models": {
+   "hash": "e41b1b4d28d88f7b",
+   "name": "GitHub Models マーケットプレイス・プレイグラウンド",
+   "notes": "確認日にMarketplace ModelsのURLがHTTP 404でした。古いガイドの無料プレイグラウンド経路はそこでは開けません。リンク前に後継を確認してください。",
+   "value": "終了・変更済み"
+  },
+  "huggingface-inference-free": {
+   "hash": "64c3909224266dd3",
+   "name": "Hugging Face 無料Inference APIクレジット（旧枠）",
+   "notes": "無料推論クレジット枠は古いガイドより大幅に縮小され、有料プランが前面に出ています。古い「無料HF推論」の主張は古いものとして扱い、現在の料金ページを確認してください。",
+   "value": "終了・大幅縮小済み"
+  }
+ }
+}
