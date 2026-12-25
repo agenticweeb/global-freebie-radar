@@ -49,24 +49,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Free tier not offered in every country; check supported regions. Billing raises limits.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "Gemini API 免费层级（AI Studio）",
-     "notes": "并非所有国家都提供免费层级；请查看支持的地区。开通计费可提高限额。",
-     "value": "免费配额，有速率限制"
-    },
-    "ja": {
-     "name": "Gemini API 無料枠（AI Studio）",
-     "notes": "無料枠は全ての国で提供されません。対応地域を確認してください。課金で上限が上がります。",
-     "value": "無料枠、レート制限あり"
-    },
-    "ru": {
-     "name": "Бесплатный тариф Gemini API (AI Studio)",
-     "notes": "Бесплатный тариф доступен не во всех странах; проверьте список регионов. Подключение оплаты повышает лимиты.",
-     "value": "Бесплатная квота с лимитами запросов"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "groqcloud",
@@ -86,24 +69,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Open-weight models; strict rate limits on free tier.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "GroqCloud 免费层级",
-     "notes": "开源权重模型；免费层级速率限制较严。",
-     "value": "免费推理，有速率限制"
-    },
-    "ja": {
-     "name": "GroqCloud 無料枠",
-     "notes": "オープンウェイトモデル。無料枠はレート制限が厳しめです。",
-     "value": "無料、レート制限付き推論"
-    },
-    "ru": {
-     "name": "Бесплатный тариф GroqCloud",
-     "notes": "Модели с открытыми весами; на бесплатном тарифе строгие лимиты запросов.",
-     "value": "Бесплатный инференс с лимитами запросов"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "openrouter-free",
@@ -123,24 +89,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Filter max price $0. Per-model data policies differ; read before sending private data.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "OpenRouter 免费模型",
-     "notes": "筛选最高价格为 $0。各模型数据政策不同；发送私人数据前请先阅读。",
-     "value": "$0 模型，有速率限制"
-    },
-    "ja": {
-     "name": "OpenRouter 無料モデル",
-     "notes": "最大価格$0で絞り込み。モデルごとにデータ方針が異なるため、個人データを送る前に確認してください。",
-     "value": "$0モデル、レート制限あり"
-    },
-    "ru": {
-     "name": "Бесплатные модели OpenRouter",
-     "notes": "Отфильтруйте по максимальной цене $0. Политики обработки данных различаются по моделям; прочитайте их, прежде чем отправлять личные данные.",
-     "value": "Модели за $0 с лимитами запросов"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "alibaba-model-studio",
@@ -161,24 +110,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Quota windows and account verification differ for mainland vs international accounts; verify in console.",
-   "offer_type": "credits",
-   "i18n": {
-    "zh": {
-     "name": "Alibaba Model Studio 免费额度",
-     "notes": "中国大陆与国际账户的额度周期和账户验证不同；请在控制台确认。",
-     "value": "按模型的免费 Token 额度"
-    },
-    "ja": {
-     "name": "Alibaba Model Studio 無料枠",
-     "notes": "枠の期間と本人確認は中国本土アカウントと国際アカウントで異なります。コンソールで確認してください。",
-     "value": "モデル別の無料トークン枠"
-    },
-    "ru": {
-     "name": "Бесплатная квота Alibaba Model Studio",
-     "notes": "Сроки квот и проверка аккаунта различаются для материкового и международного аккаунтов; уточняйте в консоли.",
-     "value": "Бесплатная квота токенов для каждой модели"
-    }
-   }
+   "offer_type": "credits"
   },
   {
    "id": "yandexgpt",
@@ -198,24 +130,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Russian billing/identity checks; payment and access limits apply outside RU/CIS.",
-   "offer_type": "credits",
-   "i18n": {
-    "zh": {
-     "name": "通过 Yandex Cloud 使用 YandexGPT",
-     "notes": "需俄罗斯账单/身份核验；俄罗斯/独联体以外有支付和访问限制。",
-     "value": "新云账户试用赠金"
-    },
-    "ja": {
-     "name": "Yandex Cloud 経由の YandexGPT",
-     "notes": "ロシアの請求・本人確認あり。RU/CIS以外では決済とアクセスに制限があります。",
-     "value": "新規クラウドアカウント向け試用特典"
-    },
-    "ru": {
-     "name": "YandexGPT через Yandex Cloud",
-     "notes": "Российская оплата и проверка личности; вне России и СНГ действуют ограничения на оплату и доступ.",
-     "value": "Пробный грант для новых облачных аккаунтов"
-    }
-   }
+   "offer_type": "credits"
   },
   {
    "id": "cloudflare-workers",
@@ -235,24 +150,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Generous free plan; CPU and request caps apply.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "Cloudflare Workers 免费版",
-     "notes": "免费计划较宽松；有 CPU 和请求上限。",
-     "value": "约每日 10 万次请求限额"
-    },
-    "ja": {
-     "name": "Cloudflare Workers Free",
-     "notes": "充実した無料プラン。CPUとリクエスト数に上限があります。",
-     "value": "1日10万リクエスト級の上限"
-    },
-    "ru": {
-     "name": "Cloudflare Workers Free",
-     "notes": "Щедрый бесплатный тариф; действуют ограничения по CPU и числу запросов.",
-     "value": "Лимиты уровня 100 тыс. запросов в день"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "oracle-always-free",
@@ -272,24 +170,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Card and identity verification required despite $0 Always Free tier. Trial credits expire in 30 days.",
-   "offer_type": "credits",
-   "i18n": {
-    "zh": {
-     "name": "Oracle Cloud Always Free + 试用额度",
-     "notes": "即使 Always Free 层级为 $0，也需银行卡和身份核验。试用额度 30 天后过期。",
-     "value": "Always Free 资源 + 30 天试用额度"
-    },
-    "ja": {
-     "name": "Oracle Cloud Always Free＋試用クレジット",
-     "notes": "$0のAlways Free枠でもカードと本人確認が必要です。試用クレジットは30日で失効します。",
-     "value": "Always Free リソース＋30日間の試用クレジット"
-    },
-    "ru": {
-     "name": "Oracle Cloud Always Free и пробные кредиты",
-     "notes": "Карта и проверка личности нужны, несмотря на тариф Always Free за $0. Пробные кредиты сгорают через 30 дней.",
-     "value": "Ресурсы Always Free и пробные кредиты на 30 дней"
-    }
-   }
+   "offer_type": "credits"
   },
   {
    "id": "alibaba-cloud-free",
@@ -310,24 +191,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Payment method and verification required; trial lengths vary by product.",
-   "offer_type": "free_trial",
-   "i18n": {
-    "zh": {
-     "name": "阿里云免费试用",
-     "notes": "需支付方式和验证；试用时长因产品而异。",
-     "value": "新账户产品试用"
-    },
-    "ja": {
-     "name": "Alibaba Cloud 無料試用",
-     "notes": "支払い方法と本人確認が必要です。試用期間は製品ごとに異なります。",
-     "value": "新規アカウント向け製品試用"
-    },
-    "ru": {
-     "name": "Бесплатный пробный период Alibaba Cloud",
-     "notes": "Нужны способ оплаты и проверка; срок пробного периода зависит от продукта.",
-     "value": "Пробные версии продуктов для новых аккаунтов"
-    }
-   }
+   "offer_type": "free_trial"
   },
   {
    "id": "tencent-cloud-free",
@@ -347,24 +211,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Mainland real-name verification for most services.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "腾讯云免费层级",
-     "notes": "大多数服务需中国大陆实名认证。",
-     "value": "新用户免费额度"
-    },
-    "ja": {
-     "name": "Tencent Cloud 無料枠",
-     "notes": "大半のサービスで中国本土の実名認証が必要です。",
-     "value": "新規ユーザー向け無料枠"
-    },
-    "ru": {
-     "name": "Бесплатный тариф Tencent Cloud",
-     "notes": "Для большинства сервисов нужна материковая проверка по настоящему имени.",
-     "value": "Бесплатные квоты для новых пользователей"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "render-free",
@@ -385,24 +232,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Free web services spin down when idle.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "Render 免费版",
-     "notes": "免费 Web 服务空闲时会休眠。",
-     "value": "免费静态站点和小型 Web 服务"
-    },
-    "ja": {
-     "name": "Render Free",
-     "notes": "無料Webサービスはアイドル時に停止します。",
-     "value": "無料の静的サイトと小規模Webサービス"
-    },
-    "ru": {
-     "name": "Render Free",
-     "notes": "Бесплатные веб-сервисы засыпают при простое.",
-     "value": "Бесплатные статические сайты и небольшие веб-сервисы"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "vercel-hobby",
@@ -423,24 +253,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Hobby terms restrict commercial use.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "Vercel Hobby",
-     "notes": "Hobby 条款限制商业用途。",
-     "value": "免费个人部署"
-    },
-    "ja": {
-     "name": "Vercel Hobby",
-     "notes": "Hobby規約では商用利用が制限されます。",
-     "value": "無料の個人向けデプロイ"
-    },
-    "ru": {
-     "name": "Vercel Hobby",
-     "notes": "Условия тарифа Hobby ограничивают коммерческое использование.",
-     "value": "Бесплатные личные развёртывания"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "github-free",
@@ -461,24 +274,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Private-repo and Actions limits on free plan.",
-   "offer_type": "free_forever",
-   "i18n": {
-    "zh": {
-     "name": "GitHub 免费版",
-     "notes": "免费计划对私有仓库和 Actions 有限制。",
-     "value": "无限公开仓库，Actions 分钟数有限"
-    },
-    "ja": {
-     "name": "GitHub Free",
-     "notes": "無料プランでは非公開リポジトリとActionsに上限があります。",
-     "value": "公開リポジトリ無制限、Actions分数は制限あり"
-    },
-    "ru": {
-     "name": "GitHub Free",
-     "notes": "На бесплатном тарифе есть лимиты на приватные репозитории и Actions.",
-     "value": "Безлимитные публичные репозитории, ограниченные минуты Actions"
-    }
-   }
+   "offer_type": "free_forever"
   },
   {
    "id": "gitlab-free",
@@ -499,24 +295,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Anti-abuse checks may ask for phone or card verification on some signups.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "GitLab 免费版",
-     "notes": "部分注册的反滥用检查可能要求手机或银行卡验证。",
-     "value": "免费仓库和 CI 分钟数"
-    },
-    "ja": {
-     "name": "GitLab Free",
-     "notes": "不正対策として、一部の登録で電話番号やカードの確認を求められる場合があります。",
-     "value": "無料リポジトリとCI分数"
-    },
-    "ru": {
-     "name": "GitLab Free",
-     "notes": "Антиспам-проверки при некоторых регистрациях могут запросить телефон или проверку карты.",
-     "value": "Бесплатные репозитории и минуты CI"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "gitee",
@@ -536,24 +315,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Real-name rules apply to some publishing features in mainland China.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "Gitee 免费托管",
-     "notes": "中国大陆部分发布功能适用实名规则。",
-     "value": "免费代码托管"
-    },
-    "ja": {
-     "name": "Gitee 無料ホスティング",
-     "notes": "中国本土では一部の公開機能に実名ルールが適用されます。",
-     "value": "無料コードホスティング"
-    },
-    "ru": {
-     "name": "Бесплатный хостинг Gitee",
-     "notes": "В материковом Китае к некоторым функциям публикации применяются правила настоящего имени.",
-     "value": "Бесплатный хостинг кода"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "sentry-developer",
@@ -574,24 +336,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Small event quota; one user class limits.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "Sentry Developer 计划",
-     "notes": "事件额度较小；约仅限一名用户。",
-     "value": "免费错误追踪额度"
-    },
-    "ja": {
-     "name": "Sentry Developer プラン",
-     "notes": "イベント枠は小さめ。1ユーザー級の上限です。",
-     "value": "無料のエラー追跡枠"
-    },
-    "ru": {
-     "name": "Тариф Sentry Developer",
-     "notes": "Небольшая квота событий; лимиты уровня одного пользователя.",
-     "value": "Бесплатная квота отслеживания ошибок"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "notion-free",
@@ -612,24 +357,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Guest and history limits on free plan.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "Notion 免费版",
-     "notes": "免费计划有访客和历史记录限制。",
-     "value": "免费个人工作区"
-    },
-    "ja": {
-     "name": "Notion Free",
-     "notes": "無料プランではゲスト数と履歴に上限があります。",
-     "value": "無料の個人ワークスペース"
-    },
-    "ru": {
-     "name": "Notion Free",
-     "notes": "На бесплатном тарифе ограничены гости и история изменений.",
-     "value": "Бесплатное личное рабочее пространство"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "bitrix24-free",
@@ -650,24 +378,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Free-plan user and storage limits have tightened over time; check current caps.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "Bitrix24 免费版",
-     "notes": "免费计划的用户和存储限制历来收紧；请查看当前上限。",
-     "value": "免费 CRM/工作区计划"
-    },
-    "ja": {
-     "name": "Bitrix24 Free",
-     "notes": "無料プランのユーザー数と容量の上限は年々厳しくなっています。現在の上限を確認してください。",
-     "value": "無料CRM／ワークスペースプラン"
-    },
-    "ru": {
-     "name": "Bitrix24 Free",
-     "notes": "Лимиты пользователей и хранилища на бесплатном тарифе со временем ужесточили; проверьте текущие ограничения.",
-     "value": "Бесплатный тариф CRM и рабочего пространства"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "feishu",
@@ -687,24 +398,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Enterprise verification unlocks more; mainland phone signup is common.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "飞书免费工作区",
-     "notes": "企业认证可解锁更多功能；通常需中国大陆手机号注册。",
-     "value": "免费文档、聊天和会议"
-    },
-    "ja": {
-     "name": "Feishu 無料ワークスペース",
-     "notes": "企業認証で機能が増えます。中国本土の電話番号での登録が一般的です。",
-     "value": "無料ドキュメント、チャット、会議"
-    },
-    "ru": {
-     "name": "Бесплатное рабочее пространство Feishu",
-     "notes": "Проверка компании открывает больше возможностей; обычно регистрируются по материковому номеру телефона.",
-     "value": "Бесплатные документы, чат и встречи"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "paystack",
@@ -724,24 +418,7 @@
    "http_status": 403,
    "checked_at": "2026-12-25",
    "notes": "Business/KYC verification required to go live in supported African markets. Site returned 403 to automated check (bot wall), URL is official.",
-   "offer_type": "revenue_share",
-   "i18n": {
-    "zh": {
-     "name": "Paystack 按量付费",
-     "notes": "在支持的非洲市场正式上线需企业/KYC 核验。自动检查时站点返回 403（机器人拦截），链接为官网。",
-     "value": "无开通费；按交易收费"
-    },
-    "ja": {
-     "name": "Paystack 従量課金",
-     "notes": "対応するアフリカ市場で本番利用するには事業者・KYC確認が必要です。自動確認では403（ボット対策）でしたが、URLは公式です。",
-     "value": "初期費用なし、取引ごとの料金"
-    },
-    "ru": {
-     "name": "Paystack с оплатой за использование",
-     "notes": "Для запуска в поддерживаемых африканских странах нужны проверка бизнеса и KYC. Сайт вернул автоматической проверке 403 (защита от ботов), ссылка официальная.",
-     "value": "Без платы за подключение; цена за транзакцию"
-    }
-   }
+   "offer_type": "revenue_share"
   },
   {
    "id": "mercadopago-dev",
@@ -761,24 +438,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Local account and identity verification per LATAM country.",
-   "offer_type": "revenue_share",
-   "i18n": {
-    "zh": {
-     "name": "Mercado Pago 开发者账户",
-     "notes": "按拉丁美洲各国要求本地账户和身份核验。",
-     "value": "无开通费；按交易收费"
-    },
-    "ja": {
-     "name": "Mercado Pago 開発者アカウント",
-     "notes": "LATAM各国で現地アカウントと本人確認が必要です。",
-     "value": "初期費用なし、取引ごとの料金"
-    },
-    "ru": {
-     "name": "Аккаунт разработчика Mercado Pago",
-     "notes": "Локальный аккаунт и проверка личности — по правилам каждой страны Латинской Америки.",
-     "value": "Без платы за подключение; цена за транзакцию"
-    }
-   }
+   "offer_type": "revenue_share"
   },
   {
    "id": "eu-org",
@@ -799,24 +459,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Subdomain, not a registrable domain. Manual approval can take a while.",
-   "offer_type": "free_forever",
-   "i18n": {
-    "zh": {
-     "name": "EU.org 免费子域名",
-     "notes": "是子域名，不是可注册域名。人工审批可能需要一段时间。",
-     "value": "免费子域名，人工审核"
-    },
-    "ja": {
-     "name": "EU.org 無料サブドメイン",
-     "notes": "登録可能なドメインではなくサブドメインです。手動承認には時間がかかる場合があります。",
-     "value": "無料サブドメイン、手動審査あり"
-    },
-    "ru": {
-     "name": "Бесплатные поддомены EU.org",
-     "notes": "Это поддомен, а не регистрируемый домен. Ручное одобрение может занять время.",
-     "value": "Бесплатный поддомен, ручная проверка"
-    }
-   }
+   "offer_type": "free_forever"
   },
   {
    "id": "is-a-dev",
@@ -836,24 +479,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "For developers' personal sites; reviewed pull request required.",
-   "offer_type": "free_forever",
-   "i18n": {
-    "zh": {
-     "name": "is-a.dev 免费子域名",
-     "notes": "面向开发者的个人站点；需提交经审核的拉取请求。",
-     "value": "通过 GitHub PR 申请免费 .is-a.dev 子域名"
-    },
-    "ja": {
-     "name": "is-a.dev 無料サブドメイン",
-     "notes": "開発者の個人サイト向け。審査付きプルリクエストが必要です。",
-     "value": "GitHub PR経由の無料 .is-a.dev サブドメイン"
-    },
-    "ru": {
-     "name": "Бесплатный поддомен is-a.dev",
-     "notes": "Для личных сайтов разработчиков; нужен проверенный pull request.",
-     "value": "Бесплатный поддомен .is-a.dev через PR на GitHub"
-    }
-   }
+   "offer_type": "free_forever"
   },
   {
    "id": "js-org",
@@ -873,24 +499,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "JavaScript projects only; reviewed pull request required.",
-   "offer_type": "free_forever",
-   "i18n": {
-    "zh": {
-     "name": "JS.ORG 免费子域名",
-     "notes": "仅限 JavaScript 项目；需提交经审核的拉取请求。",
-     "value": "免费 .js.org 子域名"
-    },
-    "ja": {
-     "name": "JS.ORG 無料サブドメイン",
-     "notes": "JavaScriptプロジェクト専用。審査付きプルリクエストが必要です。",
-     "value": "無料 .js.org サブドメイン"
-    },
-    "ru": {
-     "name": "Бесплатный поддомен JS.ORG",
-     "notes": "Только проекты на JavaScript; нужен проверенный pull request.",
-     "value": "Бесплатный поддомен .js.org"
-    }
-   }
+   "offer_type": "free_forever"
   },
   {
    "id": "duckdns",
@@ -910,24 +519,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Subdomain for dynamic IP, not a full domain.",
-   "offer_type": "free_forever",
-   "i18n": {
-    "zh": {
-     "name": "DuckDNS 动态 DNS",
-     "notes": "用于动态 IP 的子域名，不是完整域名。",
-     "value": "免费动态 DNS 子域名"
-    },
-    "ja": {
-     "name": "DuckDNS ダイナミックDNS",
-     "notes": "動的IP向けサブドメインで、フルドメインではありません。",
-     "value": "無料ダイナミックDNSサブドメイン"
-    },
-    "ru": {
-     "name": "Динамический DNS DuckDNS",
-     "notes": "Поддомен для динамического IP, а не полноценный домен.",
-     "value": "Бесплатные поддомены динамического DNS"
-    }
-   }
+   "offer_type": "free_forever"
   },
   {
    "id": "freecodecamp",
@@ -948,24 +540,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Donation-supported; certificates are free.",
-   "offer_type": "free_content",
-   "i18n": {
-    "zh": {
-     "name": "freeCodeCamp 课程",
-     "notes": "由捐赠支持；证书免费。",
-     "value": "完整免费课程和证书"
-    },
-    "ja": {
-     "name": "freeCodeCamp カリキュラム",
-     "notes": "寄付で運営。証明書も無料です。",
-     "value": "完全無料のカリキュラムと証明書"
-    },
-    "ru": {
-     "name": "Программа freeCodeCamp",
-     "notes": "Поддерживается пожертвованиями; сертификаты бесплатны.",
-     "value": "Полная бесплатная программа и сертификаты"
-    }
-   }
+   "offer_type": "free_content"
   },
   {
    "id": "cs50",
@@ -986,24 +561,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Verified certificate on edX costs money; course itself is free.",
-   "offer_type": "free_content",
-   "i18n": {
-    "zh": {
-     "name": "哈佛大学 CS50x",
-     "notes": "edX 认证证书收费；课程本身免费。",
-     "value": "免费课程内容"
-    },
-    "ja": {
-     "name": "Harvard CS50x",
-     "notes": "edXの認定証明書は有料ですが、コース自体は無料です。",
-     "value": "無料コース教材"
-    },
-    "ru": {
-     "name": "Harvard CS50x",
-     "notes": "Проверенный сертификат на edX платный; сам курс бесплатный.",
-     "value": "Бесплатные материалы курса"
-    }
-   }
+   "offer_type": "free_content"
   },
   {
    "id": "stepik",
@@ -1023,24 +581,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Some courses and certificates are paid; filter by free.",
-   "offer_type": "free_content",
-   "i18n": {
-    "zh": {
-     "name": "Stepik 免费课程",
-     "notes": "部分课程和证书收费；请按免费筛选。",
-     "value": "大型免费课程库"
-    },
-    "ja": {
-     "name": "Stepik 無料コース",
-     "notes": "一部コースと証明書は有料です。無料で絞り込んでください。",
-     "value": "大規模な無料コースカタログ"
-    },
-    "ru": {
-     "name": "Бесплатные курсы Stepik",
-     "notes": "Часть курсов и сертификатов платная; фильтруйте по бесплатным.",
-     "value": "Большой каталог бесплатных курсов"
-    }
-   }
+   "offer_type": "free_content"
   },
   {
    "id": "jmooc",
@@ -1060,24 +601,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Mostly Japanese-language courses; certificates may cost.",
-   "offer_type": "free_content",
-   "i18n": {
-    "zh": {
-     "name": "JMOOC 免费课程",
-     "notes": "多为日语课程；证书可能收费。",
-     "value": "免费日本大学 MOOC"
-    },
-    "ja": {
-     "name": "JMOOC 無料コース",
-     "notes": "主に日本語コース。証明書は有料の場合があります。",
-     "value": "日本の大学による無料MOOC"
-    },
-    "ru": {
-     "name": "Бесплатные курсы JMOOC",
-     "notes": "В основном курсы на японском; сертификаты могут быть платными.",
-     "value": "Бесплатные MOOC японских университетов"
-    }
-   }
+   "offer_type": "free_content"
   },
   {
    "id": "platzi-free",
@@ -1097,24 +621,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Most of the catalog is paid; only marked classes are free.",
-   "offer_type": "free_content",
-   "i18n": {
-    "zh": {
-     "name": "Platzi 免费课程",
-     "notes": "大部分课程收费；仅标注的课程免费。",
-     "value": "精选西班牙语免费课程"
-    },
-    "ja": {
-     "name": "Platzi 無料授業",
-     "notes": "カタログの大半は有料で、表示のある授業だけが無料です。",
-     "value": "スペイン語の厳選無料授業"
-    },
-    "ru": {
-     "name": "Бесплатные занятия Platzi",
-     "notes": "Большая часть каталога платная; бесплатны только отмеченные занятия.",
-     "value": "Отдельные бесплатные занятия на испанском"
-    }
-   }
+   "offer_type": "free_content"
   },
   {
    "id": "epic-free-games",
@@ -1135,24 +642,7 @@
    "http_status": 403,
    "checked_at": "2026-12-25",
    "notes": "Claim window rotates weekly. Store returned 403 to automated check (bot wall), URL is official. Regional availability varies.",
-   "offer_type": "free_content",
-   "i18n": {
-    "zh": {
-     "name": "Epic Games 每周免费游戏",
-     "notes": "领取窗口每周轮换。自动检查时商店返回 403（机器人拦截），链接为官网。各地区可用性不同。",
-     "value": "轮换免费游戏，领取后保留"
-    },
-    "ja": {
-     "name": "Epic Games 週替わり無料ゲーム",
-     "notes": "受取期間は週替わり。自動確認では403（ボット対策）でしたが、URLは公式です。地域により提供状況が異なります。",
-     "value": "受け取って保持できる週替わり無料ゲーム"
-    },
-    "ru": {
-     "name": "Еженедельные бесплатные игры Epic Games",
-     "notes": "Окно получения меняется каждую неделю. Магазин вернул автоматической проверке 403 (защита от ботов), ссылка официальная. Доступность зависит от региона.",
-     "value": "Сменяющиеся бесплатные игры: забрать и оставить себе"
-    }
-   }
+   "offer_type": "free_content"
   },
   {
    "id": "itch-free",
@@ -1172,24 +662,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Creator-set pricing; filter price $0.",
-   "offer_type": "free_content",
-   "i18n": {
-    "zh": {
-     "name": "itch.io 免费游戏",
-     "notes": "价格由创作者设定；筛选价格 $0。",
-     "value": "数千款免费/随心付游戏"
-    },
-    "ja": {
-     "name": "itch.io 無料ゲーム",
-     "notes": "価格はクリエイター設定。価格$0で絞り込んでください。",
-     "value": "無料／任意価格ゲームが数千本"
-    },
-    "ru": {
-     "name": "Бесплатные игры itch.io",
-     "notes": "Цену задаёт автор; фильтруйте по цене $0.",
-     "value": "Тысячи бесплатных игр и игр с оплатой по желанию"
-    }
-   }
+   "offer_type": "free_content"
   },
   {
    "id": "gog-free",
@@ -1210,24 +683,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Giveaways rotate; claim into account to keep.",
-   "offer_type": "free_content",
-   "i18n": {
-    "zh": {
-     "name": "GOG 免费游戏",
-     "notes": "赠送活动轮换；领取到账户后保留。",
-     "value": "轮换免费无 DRM 游戏"
-    },
-    "ja": {
-     "name": "GOG 無料ゲーム",
-     "notes": "配布は入れ替わります。アカウントに受け取れば保持できます。",
-     "value": "週替わりの無料DRMフリーゲーム"
-    },
-    "ru": {
-     "name": "Бесплатные игры GOG",
-     "notes": "Раздачи меняются; заберите игру в аккаунт, чтобы оставить её себе.",
-     "value": "Сменяющиеся бесплатные игры без DRM"
-    }
-   }
+   "offer_type": "free_content"
   },
   {
    "id": "vk-play",
@@ -1247,24 +703,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "VK account/phone may be required; regional restrictions apply.",
-   "offer_type": "free_content",
-   "i18n": {
-    "zh": {
-     "name": "VK Play 免费游戏",
-     "notes": "可能需 VK 账户/手机号；有地区限制。",
-     "value": "免费游玩游戏库"
-    },
-    "ja": {
-     "name": "VK Play 無料ゲーム",
-     "notes": "VKアカウントや電話番号が必要な場合があります。地域制限が適用されます。",
-     "value": "無料プレイカタログ"
-    },
-    "ru": {
-     "name": "Бесплатные игры VK Play",
-     "notes": "Может понадобиться аккаунт или телефон VK; действуют региональные ограничения.",
-     "value": "Каталог условно-бесплатных игр"
-    }
-   }
+   "offer_type": "free_content"
   },
   {
    "id": "dmm-games",
@@ -1284,24 +723,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Japan-focused; some content and payments are region-locked.",
-   "offer_type": "free_content",
-   "i18n": {
-    "zh": {
-     "name": "DMM GAMES 免费游戏",
-     "notes": "面向日本；部分内容和支付有地区锁定。",
-     "value": "免费游玩的日本游戏"
-    },
-    "ja": {
-     "name": "DMM GAMES 無料タイトル",
-     "notes": "日本中心。一部コンテンツと決済は地域制限があります。",
-     "value": "無料プレイの日本向けタイトル"
-    },
-    "ru": {
-     "name": "Бесплатные игры DMM GAMES",
-     "notes": "Ориентировано на Японию; часть контента и платежей привязана к региону.",
-     "value": "Условно-бесплатные японские игры"
-    }
-   }
+   "offer_type": "free_content"
   },
   {
    "id": "figma-free",
@@ -1322,24 +744,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "File/page limits on Starter plan.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "Figma Starter",
-     "notes": "Starter 计划有文件/页面限制。",
-     "value": "免费设计文件，有限制"
-    },
-    "ja": {
-     "name": "Figma Starter",
-     "notes": "Starterプランではファイル数とページ数に上限があります。",
-     "value": "上限付き無料デザインファイル"
-    },
-    "ru": {
-     "name": "Figma Starter",
-     "notes": "На тарифе Starter есть лимиты на файлы и страницы.",
-     "value": "Бесплатные файлы дизайна с лимитами"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "canva-free",
@@ -1359,24 +764,7 @@
    "http_status": 403,
    "checked_at": "2026-12-25",
    "notes": "Premium assets are watermarked/paid. Site returned 403 to automated check (bot wall), URL is official.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "Canva 免费版",
-     "notes": "高级素材带水印/收费。自动检查时站点返回 403（机器人拦截），链接为官网。",
-     "value": "免费编辑器和模板库"
-    },
-    "ja": {
-     "name": "Canva Free",
-     "notes": "プレミアム素材は透かし入りまたは有料です。自動確認では403（ボット対策）でしたが、URLは公式です。",
-     "value": "無料エディタとテンプレート集"
-    },
-    "ru": {
-     "name": "Canva Free",
-     "notes": "Премиум-материалы платные или с водяным знаком. Сайт вернул автоматической проверке 403 (защита от ботов), ссылка официальная.",
-     "value": "Бесплатный редактор и библиотека шаблонов"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "photopea",
@@ -1397,24 +785,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Ad-supported; no signup needed to edit.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "Photopea 免费编辑器",
-     "notes": "广告支持；无需注册即可编辑。",
-     "value": "浏览器中免费的类 Photoshop 编辑器"
-    },
-    "ja": {
-     "name": "Photopea 無料エディタ",
-     "notes": "広告表示あり。編集に登録は不要です。",
-     "value": "ブラウザで使える無料Photoshop風エディタ"
-    },
-    "ru": {
-     "name": "Бесплатный редактор Photopea",
-     "notes": "С рекламой; для редактирования регистрация не нужна.",
-     "value": "Бесплатный редактор в духе Photoshop в браузере"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "pixso",
@@ -1434,24 +805,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Mainland phone signup is common.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "Pixso 免费计划",
-     "notes": "通常需中国大陆手机号注册。",
-     "value": "免费协作设计工具"
-    },
-    "ja": {
-     "name": "Pixso 無料プラン",
-     "notes": "中国本土の電話番号での登録が一般的です。",
-     "value": "無料の共同デザインツール"
-    },
-    "ru": {
-     "name": "Бесплатный тариф Pixso",
-     "notes": "Обычно регистрируются по материковому номеру телефона.",
-     "value": "Бесплатный инструмент совместного дизайна"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "penpot",
@@ -1472,24 +826,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Open source; self-host to avoid hosted limits.",
-   "offer_type": "free_forever",
-   "i18n": {
-    "zh": {
-     "name": "Penpot 免费/开源版",
-     "notes": "开源；自托管可避开托管版限制。",
-     "value": "免费托管计划和自托管"
-    },
-    "ja": {
-     "name": "Penpot 無料／オープンソース",
-     "notes": "オープンソース。ホスト版の上限を避けるにはセルフホストしてください。",
-     "value": "無料ホストプランとセルフホスティング"
-    },
-    "ru": {
-     "name": "Penpot: бесплатно и с открытым исходным кодом",
-     "notes": "Открытый исходный код; разместите у себя, чтобы обойти лимиты хостинга.",
-     "value": "Бесплатный хостинг-тариф и самостоятельное размещение"
-    }
-   }
+   "offer_type": "free_forever"
   },
   {
    "id": "khan-academy",
@@ -1510,24 +847,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Nonprofit; no card, no upsell wall for core content.",
-   "offer_type": "free_content",
-   "i18n": {
-    "zh": {
-     "name": "Khan Academy",
-     "notes": "非营利组织；核心内容无需银行卡，无付费墙。",
-     "value": "从 K-12 到大学初期的免费课程"
-    },
-    "ja": {
-     "name": "Khan Academy",
-     "notes": "非営利団体。カード不要で、主要教材に課金壁はありません。",
-     "value": "小中高から大学初級までの無料レッスン"
-    },
-    "ru": {
-     "name": "Khan Academy",
-     "notes": "Некоммерческий проект; без карты и без платной стены для основного контента.",
-     "value": "Бесплатные уроки от начальной школы до младших курсов вуза"
-    }
-   }
+   "offer_type": "free_content"
   },
   {
    "id": "nhk-japanese",
@@ -1548,24 +868,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Redirects to NHK World lesson pages.",
-   "offer_type": "free_content",
-   "i18n": {
-    "zh": {
-     "name": "NHK World 学日语",
-     "notes": "会跳转到 NHK World 课程页面。",
-     "value": "免费日语课程和音频"
-    },
-    "ja": {
-     "name": "NHK World 日本語学習",
-     "notes": "NHK Worldのレッスンページへリダイレクトします。",
-     "value": "無料の日本語レッスンと音声"
-    },
-    "ru": {
-     "name": "NHK World: учим японский",
-     "notes": "Перенаправляет на страницы уроков NHK World.",
-     "value": "Бесплатные уроки японского и аудио"
-    }
-   }
+   "offer_type": "free_content"
   },
   {
    "id": "gumroad",
@@ -1586,24 +889,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Payout identity/tax verification required; per-sale fee applies.",
-   "offer_type": "revenue_share",
-   "i18n": {
-    "zh": {
-     "name": "Gumroad 无前期费用销售",
-     "notes": "提现需身份/税务核验；每笔销售收取费用。",
-     "value": "无月费；每笔销售抽成"
-    },
-    "ja": {
-     "name": "Gumroad 初期費用なしで販売",
-     "notes": "出金には本人・税務確認が必要です。販売ごとに手数料がかかります。",
-     "value": "月額なし、販売ごとの手数料"
-    },
-    "ru": {
-     "name": "Продажи на Gumroad без стартовой платы",
-     "notes": "Для выплат нужны проверка личности и налогов; взимается комиссия с каждой продажи.",
-     "value": "Без ежемесячной платы; комиссия с продажи"
-    }
-   }
+   "offer_type": "revenue_share"
   },
   {
    "id": "kofi",
@@ -1624,24 +910,7 @@
    "http_status": 403,
    "checked_at": "2026-12-25",
    "notes": "Payouts run through payment providers with their own KYC. Site returned 403 to automated check (bot wall), URL is official.",
-   "offer_type": "revenue_share",
-   "i18n": {
-    "zh": {
-     "name": "Ko-fi 免费页面",
-     "notes": "提现通过支付服务商进行，需其 KYC。自动检查时站点返回 403（机器人拦截），链接为官网。",
-     "value": "免费打赏/商店页面；部分功能收费"
-    },
-    "ja": {
-     "name": "Ko-fi 無料ページ",
-     "notes": "出金は決済事業者経由で、各社のKYCが必要です。自動確認では403（ボット対策）でしたが、URLは公式です。",
-     "value": "無料チップ／ショップページ、一部機能は手数料あり"
-    },
-    "ru": {
-     "name": "Бесплатная страница Ko-fi",
-     "notes": "Выплаты идут через платёжных провайдеров с их собственным KYC. Сайт вернул автоматической проверке 403 (защита от ботов), ссылка официальная.",
-     "value": "Бесплатная страница чаевых и магазина; комиссии на части функций"
-    }
-   }
+   "offer_type": "revenue_share"
   },
   {
    "id": "bilibili-creator",
@@ -1661,24 +930,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Mainland real-name verification required for monetization.",
-   "offer_type": "revenue_share",
-   "i18n": {
-    "zh": {
-     "name": "Bilibili 创作者计划",
-     "notes": "变现需中国大陆实名认证。",
-     "value": "免费上传和创作者激励"
-    },
-    "ja": {
-     "name": "Bilibili クリエイタープログラム",
-     "notes": "収益化には中国本土の実名認証が必要です。",
-     "value": "無料投稿とクリエイター特典"
-    },
-    "ru": {
-     "name": "Программа для авторов Bilibili",
-     "notes": "Для монетизации нужна материковая проверка по настоящему имени.",
-     "value": "Бесплатная загрузка и поощрения для авторов"
-    }
-   }
+   "offer_type": "revenue_share"
   },
   {
    "id": "boosty",
@@ -1698,24 +950,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Payout identity checks and regional payout limits apply.",
-   "offer_type": "revenue_share",
-   "i18n": {
-    "zh": {
-     "name": "Boosty 创作者页面",
-     "notes": "提现需身份核验，有地区提现限制。",
-     "value": "免费页面；每笔支付抽佣"
-    },
-    "ja": {
-     "name": "Boosty クリエイターページ",
-     "notes": "出金時の本人確認と地域ごとの出金制限があります。",
-     "value": "無料ページ、支払いごとの手数料"
-    },
-    "ru": {
-     "name": "Страница автора на Boosty",
-     "notes": "Действуют проверки личности для выплат и региональные лимиты выплат.",
-     "value": "Бесплатная страница; комиссия с платежа"
-    }
-   }
+   "offer_type": "revenue_share"
   },
   {
    "id": "hotmart",
@@ -1736,24 +971,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Identity/tax verification for payouts; strong LATAM buyer base.",
-   "offer_type": "revenue_share",
-   "i18n": {
-    "zh": {
-     "name": "Hotmart 销售数字产品",
-     "notes": "提现需身份/税务核验；拉丁美洲买家基础强。",
-     "value": "无前期费用；每笔销售抽佣"
-    },
-    "ja": {
-     "name": "Hotmart デジタル商品販売",
-     "notes": "出金には本人・税務確認が必要です。LATAMの購入者層が強いです。",
-     "value": "初期費用なし、販売ごとの手数料"
-    },
-    "ru": {
-     "name": "Продажа цифровых продуктов на Hotmart",
-     "notes": "Проверка личности и налогов для выплат; сильная аудитория покупателей в Латинской Америке.",
-     "value": "Без стартовой платы; комиссия с продажи"
-    }
-   }
+   "offer_type": "revenue_share"
   },
   {
    "id": "niconico",
@@ -1773,24 +991,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Premium upsells exist; core posting is free.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "Niconico 免费账户",
-     "notes": "有高级版推销；核心发布功能免费。",
-     "value": "免费发布和观看视频"
-    },
-    "ja": {
-     "name": "ニコニコ無料アカウント",
-     "notes": "プレミアムへの誘導はありますが、基本の投稿は無料です。",
-     "value": "無料の動画投稿と視聴"
-    },
-    "ru": {
-     "name": "Бесплатный аккаунт Niconico",
-     "notes": "Есть премиум-предложения; основная публикация бесплатна.",
-     "value": "Бесплатная публикация и просмотр видео"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "altare-always-free",
@@ -1810,24 +1011,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Always Free tier; fair-use and account verification apply.",
-   "offer_type": "free_forever",
-   "i18n": {
-    "zh": {
-     "name": "Altare Always Free",
-     "notes": "Always Free 层级；适用合理使用和账户核验。",
-     "value": "Always Free 应用托管"
-    },
-    "ja": {
-     "name": "Altare Always Free",
-     "notes": "Always Free枠。公平利用とアカウント確認が適用されます。",
-     "value": "Always Free アプリホスティング"
-    },
-    "ru": {
-     "name": "Altare Always Free",
-     "notes": "Тариф Always Free; действуют добросовестное использование и проверка аккаунта.",
-     "value": "Хостинг приложений Always Free"
-    }
-   }
+   "offer_type": "free_forever"
   },
   {
    "id": "neon-free-postgres",
@@ -1847,24 +1031,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Free plan limits apply; verify current storage/compute caps.",
-   "offer_type": "free_tier",
-   "i18n": {
-    "zh": {
-     "name": "Neon 免费 Postgres",
-     "notes": "免费计划有限制；请确认当前存储/计算上限。",
-     "value": "免费 Postgres 层级"
-    },
-    "ja": {
-     "name": "Neon Free Postgres",
-     "notes": "無料プランの上限があります。現在の容量とコンピュート上限を確認してください。",
-     "value": "無料Postgres枠"
-    },
-    "ru": {
-     "name": "Neon Free Postgres",
-     "notes": "Действуют лимиты бесплатного тарифа; проверьте текущие ограничения хранилища и вычислений.",
-     "value": "Бесплатный тариф Postgres"
-    }
-   }
+   "offer_type": "free_tier"
   },
   {
    "id": "modal-credits",
@@ -1884,24 +1051,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "notes": "Starter credits per pricing page; verify eligibility and caps.",
-   "offer_type": "credits",
-   "i18n": {
-    "zh": {
-     "name": "Modal 每月 $30 额度",
-     "notes": "入门额度见定价页；请确认资格和上限。",
-     "value": "每月 $30 入门额度"
-    },
-    "ja": {
-     "name": "Modal 月額$30クレジット",
-     "notes": "料金ページ記載のスタータークレジット。対象条件と上限を確認してください。",
-     "value": "月額$30のスタータークレジット"
-    },
-    "ru": {
-     "name": "Кредиты Modal на $30 в месяц",
-     "notes": "Стартовые кредиты указаны на странице цен; проверьте право на участие и лимиты.",
-     "value": "Стартовые кредиты $30 в месяц"
-    }
-   }
+   "offer_type": "credits"
   }
  ],
  "dead_offers": [
@@ -1918,24 +1068,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "status": "dead_or_changed",
-   "notes": "Original free-tier terms changed (plans, rate limits and data-use conditions). Do not promise a no-card free API from old guides; verify current plan terms in the console.",
-   "i18n": {
-    "zh": {
-     "name": "Mistral La Plateforme 免费/Experiment 层级（最初推出时）",
-     "notes": "原免费层级条款已变更（计划、速率限制和数据使用条件）。不要依据旧指南承诺免卡免费 API；请在控制台确认当前计划条款。",
-     "value": ""
-    },
-    "ja": {
-     "name": "Mistral La Plateforme 無料／Experiment枠（当初の形）",
-     "notes": "当初の無料枠条件は変更されました（プラン、レート制限、データ利用条件）。古いガイドの「カード不要の無料API」を鵜呑みにせず、コンソールで現在のプラン条件を確認してください。",
-     "value": "終了・条件変更済み"
-    },
-    "ru": {
-     "name": "Бесплатный тариф Experiment в Mistral La Plateforme (в исходном виде)",
-     "notes": "Исходные условия бесплатного тарифа изменились: тарифы, лимиты запросов и условия использования данных. Не обещайте бесплатный API без карты по старым гайдам; проверяйте текущие условия тарифа в консоли.",
-     "value": "Закрыто или изменено"
-    }
-   }
+   "notes": "Original free-tier terms changed (plans, rate limits and data-use conditions). Do not promise a no-card free API from old guides; verify current plan terms in the console."
   },
   {
    "id": "github-models",
@@ -1950,24 +1083,7 @@
    "http_status": 404,
    "checked_at": "2026-12-25",
    "status": "dead_or_changed",
-   "notes": "Marketplace Models URL returned HTTP 404 on check date; the free playground route from older guides no longer resolves there. Verify any successor before linking.",
-   "i18n": {
-    "zh": {
-     "name": "GitHub Models 市场体验场",
-     "notes": "检查日市场 Models 链接返回 HTTP 404；旧指南中的免费体验入口已无法在该处打开。链接前请确认替代入口。",
-     "value": ""
-    },
-    "ja": {
-     "name": "GitHub Models マーケットプレイス・プレイグラウンド",
-     "notes": "確認日にMarketplace ModelsのURLがHTTP 404でした。古いガイドの無料プレイグラウンド経路はそこでは開けません。リンク前に後継を確認してください。",
-     "value": "終了・変更済み"
-    },
-    "ru": {
-     "name": "Песочница маркетплейса GitHub Models",
-     "notes": "URL маркетплейса Models на дату проверки вернул HTTP 404; бесплатный путь в песочницу из старых гайдов там больше не открывается. Проверяйте преемника, прежде чем давать ссылку.",
-     "value": "Закрыто или изменено"
-    }
-   }
+   "notes": "Marketplace Models URL returned HTTP 404 on check date; the free playground route from older guides no longer resolves there. Verify any successor before linking."
   },
   {
    "id": "huggingface-inference-free",
@@ -1982,24 +1098,7 @@
    "http_status": 200,
    "checked_at": "2026-12-25",
    "status": "dead_or_changed",
-   "notes": "Free inference credit allowance was sharply reduced versus older guides, with paid plans pushed instead. Treat old 'free HF inference' claims as stale; check current pricing page.",
-   "i18n": {
-    "zh": {
-     "name": "Hugging Face 免费 Inference API 额度（旧额度）",
-     "notes": "与旧指南相比，免费推理额度已大幅削减，转为推付费计划。旧的“免费 HF 推理”说法已过时；请查看当前定价页。",
-     "value": ""
-    },
-    "ja": {
-     "name": "Hugging Face 無料Inference APIクレジット（旧枠）",
-     "notes": "無料推論クレジット枠は古いガイドより大幅に縮小され、有料プランが前面に出ています。古い「無料HF推論」の主張は古いものとして扱い、現在の料金ページを確認してください。",
-     "value": "終了・大幅縮小済み"
-    },
-    "ru": {
-     "name": "Бесплатные кредиты Hugging Face Inference API (старый лимит)",
-     "notes": "Лимит бесплатных кредитов на инференс резко сократили по сравнению со старыми гайдами, вместо этого продвигают платные тарифы. Считайте старые заявления о бесплатном инференсе HF устаревшими; проверяйте текущую страницу цен.",
-     "value": "Закрыто или изменено"
-    }
-   }
+   "notes": "Free inference credit allowance was sharply reduced versus older guides, with paid plans pushed instead. Treat old 'free HF inference' claims as stale; check current pricing page."
   }
  ],
  "tier_grades": {
