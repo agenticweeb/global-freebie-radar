@@ -1,0 +1,1110 @@
+{
+ "schema": "global-freebie-radar/1",
+ "generated_at": "2026-12-25",
+ "checked_at": "2026-12-25",
+ "categories": [
+  "AI & APIs",
+  "Cloud & Servers",
+  "Dev Tools",
+  "SaaS & Productivity",
+  "Domains & Email",
+  "Courses & Certs",
+  "Games & Media",
+  "Design & Video",
+  "Education / Student",
+  "Creator Perks"
+ ],
+ "regions": [
+  "GLOBAL",
+  "US",
+  "EU",
+  "CN",
+  "JP",
+  "RU_CIS",
+  "MEA",
+  "LATAM"
+ ],
+ "tiers": [
+  "S",
+  "A",
+  "B",
+  "C"
+ ],
+ "offers": [
+  {
+   "id": "google-ai-studio",
+   "name": "Gemini API free tier (AI Studio)",
+   "provider": "Google",
+   "category": "AI & APIs",
+   "regions": [
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Free quota, rate-limited",
+   "url": "https://aistudio.google.com/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Free tier not offered in every country; check supported regions. Billing raises limits.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "groqcloud",
+   "name": "GroqCloud free tier",
+   "provider": "Groq",
+   "category": "AI & APIs",
+   "regions": [
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Free rate-limited inference",
+   "url": "https://console.groq.com/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Open-weight models; strict rate limits on free tier.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "openrouter-free",
+   "name": "OpenRouter free models",
+   "provider": "OpenRouter",
+   "category": "AI & APIs",
+   "regions": [
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "$0 models, rate-limited",
+   "url": "https://openrouter.ai/models",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Filter max price $0. Per-model data policies differ; read before sending private data.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "alibaba-model-studio",
+   "name": "Alibaba Model Studio free quota",
+   "provider": "Alibaba Cloud",
+   "category": "AI & APIs",
+   "regions": [
+    "CN",
+    "GLOBAL"
+   ],
+   "tier": "B",
+   "value_label": "Per-model free token quota",
+   "url": "https://modelstudio.console.alibabacloud.com/",
+   "card_required": true,
+   "kyc_required": true,
+   "expires_at": null,
+   "claim_window_days": 90,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Quota windows and account verification differ for mainland vs international accounts; verify in console.",
+   "offer_type": "credits"
+  },
+  {
+   "id": "yandexgpt",
+   "name": "YandexGPT via Yandex Cloud",
+   "provider": "Yandex",
+   "category": "AI & APIs",
+   "regions": [
+    "RU_CIS"
+   ],
+   "tier": "B",
+   "value_label": "Trial grant for new cloud accounts",
+   "url": "https://yandex.cloud/en/services/yandexgpt",
+   "card_required": true,
+   "kyc_required": true,
+   "expires_at": null,
+   "claim_window_days": 60,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Russian billing/identity checks; payment and access limits apply outside RU/CIS.",
+   "offer_type": "credits"
+  },
+  {
+   "id": "cloudflare-workers",
+   "name": "Cloudflare Workers Free",
+   "provider": "Cloudflare",
+   "category": "Cloud & Servers",
+   "regions": [
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "100k requests/day class limits",
+   "url": "https://workers.cloudflare.com/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Generous free plan; CPU and request caps apply.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "oracle-always-free",
+   "name": "Oracle Cloud Always Free + trial credits",
+   "provider": "Oracle",
+   "category": "Cloud & Servers",
+   "regions": [
+    "GLOBAL"
+   ],
+   "tier": "B",
+   "value_label": "Always Free resources + 30-day trial credits",
+   "url": "https://www.oracle.com/cloud/free/",
+   "card_required": true,
+   "kyc_required": true,
+   "expires_at": null,
+   "claim_window_days": 30,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Card and identity verification required despite $0 Always Free tier. Trial credits expire in 30 days.",
+   "offer_type": "credits"
+  },
+  {
+   "id": "alibaba-cloud-free",
+   "name": "Alibaba Cloud free trial",
+   "provider": "Alibaba Cloud",
+   "category": "Cloud & Servers",
+   "regions": [
+    "CN",
+    "GLOBAL"
+   ],
+   "tier": "B",
+   "value_label": "Product trials for new accounts",
+   "url": "https://www.alibabacloud.com/free",
+   "card_required": true,
+   "kyc_required": true,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Payment method and verification required; trial lengths vary by product.",
+   "offer_type": "free_trial"
+  },
+  {
+   "id": "tencent-cloud-free",
+   "name": "Tencent Cloud free tier",
+   "provider": "Tencent Cloud",
+   "category": "Cloud & Servers",
+   "regions": [
+    "CN"
+   ],
+   "tier": "B",
+   "value_label": "Free quotas for new users",
+   "url": "https://www.tencentcloud.com/act/pro/free",
+   "card_required": false,
+   "kyc_required": true,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Mainland real-name verification for most services.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "render-free",
+   "name": "Render Free",
+   "provider": "Render",
+   "category": "Cloud & Servers",
+   "regions": [
+    "US",
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Free static sites and small web services",
+   "url": "https://render.com/pricing",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Free web services spin down when idle.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "vercel-hobby",
+   "name": "Vercel Hobby",
+   "provider": "Vercel",
+   "category": "Cloud & Servers",
+   "regions": [
+    "GLOBAL",
+    "US"
+   ],
+   "tier": "A",
+   "value_label": "Free personal deployments",
+   "url": "https://vercel.com/pricing",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Hobby terms restrict commercial use.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "github-free",
+   "name": "GitHub Free",
+   "provider": "GitHub",
+   "category": "Dev Tools",
+   "regions": [
+    "GLOBAL",
+    "US"
+   ],
+   "tier": "S",
+   "value_label": "Unlimited public repos, limited Actions minutes",
+   "url": "https://github.com/pricing",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Private-repo and Actions limits on free plan.",
+   "offer_type": "free_forever"
+  },
+  {
+   "id": "gitlab-free",
+   "name": "GitLab Free",
+   "provider": "GitLab",
+   "category": "Dev Tools",
+   "regions": [
+    "GLOBAL",
+    "EU"
+   ],
+   "tier": "A",
+   "value_label": "Free repos and CI minutes",
+   "url": "https://about.gitlab.com/pricing/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Anti-abuse checks may ask for phone or card verification on some signups.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "gitee",
+   "name": "Gitee free hosting",
+   "provider": "OSChina / Gitee",
+   "category": "Dev Tools",
+   "regions": [
+    "CN"
+   ],
+   "tier": "A",
+   "value_label": "Free code hosting",
+   "url": "https://gitee.com/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Real-name rules apply to some publishing features in mainland China.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "sentry-developer",
+   "name": "Sentry Developer plan",
+   "provider": "Sentry",
+   "category": "Dev Tools",
+   "regions": [
+    "US",
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Free error tracking quota",
+   "url": "https://sentry.io/pricing/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Small event quota; one user class limits.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "notion-free",
+   "name": "Notion Free",
+   "provider": "Notion",
+   "category": "SaaS & Productivity",
+   "regions": [
+    "US",
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Free personal workspace",
+   "url": "https://www.notion.com/pricing",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Guest and history limits on free plan.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "bitrix24-free",
+   "name": "Bitrix24 Free",
+   "provider": "Bitrix24",
+   "category": "SaaS & Productivity",
+   "regions": [
+    "RU_CIS",
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Free CRM/workspace plan",
+   "url": "https://www.bitrix24.com/prices/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Free-plan user and storage limits have tightened over time; check current caps.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "feishu",
+   "name": "Feishu free workspace",
+   "provider": "ByteDance",
+   "category": "SaaS & Productivity",
+   "regions": [
+    "CN"
+   ],
+   "tier": "A",
+   "value_label": "Free docs, chat and meetings",
+   "url": "https://www.feishu.cn/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Enterprise verification unlocks more; mainland phone signup is common.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "paystack",
+   "name": "Paystack pay-as-you-go",
+   "provider": "Paystack",
+   "category": "SaaS & Productivity",
+   "regions": [
+    "MEA"
+   ],
+   "tier": "C",
+   "value_label": "No setup fee; per-transaction pricing",
+   "url": "https://paystack.com/pricing",
+   "card_required": false,
+   "kyc_required": true,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 403,
+   "checked_at": "2026-12-25",
+   "notes": "Business/KYC verification required to go live in supported African markets. Site returned 403 to automated check (bot wall), URL is official.",
+   "offer_type": "revenue_share"
+  },
+  {
+   "id": "mercadopago-dev",
+   "name": "Mercado Pago developer account",
+   "provider": "Mercado Libre",
+   "category": "SaaS & Productivity",
+   "regions": [
+    "LATAM"
+   ],
+   "tier": "C",
+   "value_label": "No setup fee; per-transaction pricing",
+   "url": "https://www.mercadopago.com/developers/en",
+   "card_required": false,
+   "kyc_required": true,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Local account and identity verification per LATAM country.",
+   "offer_type": "revenue_share"
+  },
+  {
+   "id": "eu-org",
+   "name": "EU.org free subdomains",
+   "provider": "EU.org",
+   "category": "Domains & Email",
+   "regions": [
+    "EU",
+    "GLOBAL"
+   ],
+   "tier": "S",
+   "value_label": "Free subdomain, manual review",
+   "url": "https://nic.eu.org/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Subdomain, not a registrable domain. Manual approval can take a while.",
+   "offer_type": "free_forever"
+  },
+  {
+   "id": "is-a-dev",
+   "name": "is-a.dev free subdomain",
+   "provider": "is-a.dev",
+   "category": "Domains & Email",
+   "regions": [
+    "GLOBAL"
+   ],
+   "tier": "S",
+   "value_label": "Free .is-a.dev subdomain via GitHub PR",
+   "url": "https://www.is-a.dev/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "For developers' personal sites; reviewed pull request required.",
+   "offer_type": "free_forever"
+  },
+  {
+   "id": "js-org",
+   "name": "JS.ORG free subdomain",
+   "provider": "JS.ORG",
+   "category": "Domains & Email",
+   "regions": [
+    "GLOBAL"
+   ],
+   "tier": "S",
+   "value_label": "Free .js.org subdomain",
+   "url": "https://js.org/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "JavaScript projects only; reviewed pull request required.",
+   "offer_type": "free_forever"
+  },
+  {
+   "id": "duckdns",
+   "name": "DuckDNS dynamic DNS",
+   "provider": "DuckDNS",
+   "category": "Domains & Email",
+   "regions": [
+    "GLOBAL"
+   ],
+   "tier": "S",
+   "value_label": "Free dynamic-DNS subdomains",
+   "url": "https://www.duckdns.org/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Subdomain for dynamic IP, not a full domain.",
+   "offer_type": "free_forever"
+  },
+  {
+   "id": "freecodecamp",
+   "name": "freeCodeCamp curriculum",
+   "provider": "freeCodeCamp",
+   "category": "Courses & Certs",
+   "regions": [
+    "US",
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Full free curriculum and certificates",
+   "url": "https://www.freecodecamp.org/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Donation-supported; certificates are free.",
+   "offer_type": "free_content"
+  },
+  {
+   "id": "cs50",
+   "name": "Harvard CS50x",
+   "provider": "Harvard University",
+   "category": "Courses & Certs",
+   "regions": [
+    "US",
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Free course content",
+   "url": "https://cs50.harvard.edu/x/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Verified certificate on edX costs money; course itself is free.",
+   "offer_type": "free_content"
+  },
+  {
+   "id": "stepik",
+   "name": "Stepik free courses",
+   "provider": "Stepik",
+   "category": "Courses & Certs",
+   "regions": [
+    "RU_CIS"
+   ],
+   "tier": "A",
+   "value_label": "Large free course catalog",
+   "url": "https://stepik.org/catalog",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Some courses and certificates are paid; filter by free.",
+   "offer_type": "free_content"
+  },
+  {
+   "id": "jmooc",
+   "name": "JMOOC free courses",
+   "provider": "JMOOC",
+   "category": "Courses & Certs",
+   "regions": [
+    "JP"
+   ],
+   "tier": "A",
+   "value_label": "Free Japanese university MOOCs",
+   "url": "https://www.jmooc.jp/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Mostly Japanese-language courses; certificates may cost.",
+   "offer_type": "free_content"
+  },
+  {
+   "id": "platzi-free",
+   "name": "Platzi free classes",
+   "provider": "Platzi",
+   "category": "Courses & Certs",
+   "regions": [
+    "LATAM"
+   ],
+   "tier": "A",
+   "value_label": "Selected free classes in Spanish",
+   "url": "https://platzi.com/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Most of the catalog is paid; only marked classes are free.",
+   "offer_type": "free_content"
+  },
+  {
+   "id": "epic-free-games",
+   "name": "Epic Games weekly free games",
+   "provider": "Epic Games",
+   "category": "Games & Media",
+   "regions": [
+    "US",
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Rotating free games to claim and keep",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": 7,
+   "http_status": 403,
+   "checked_at": "2026-12-25",
+   "notes": "Claim window rotates weekly. Store returned 403 to automated check (bot wall), URL is official. Regional availability varies.",
+   "offer_type": "free_content"
+  },
+  {
+   "id": "itch-free",
+   "name": "itch.io free games",
+   "provider": "itch.io",
+   "category": "Games & Media",
+   "regions": [
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Thousands of free/pay-what-you-want games",
+   "url": "https://itch.io/games/free",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Creator-set pricing; filter price $0.",
+   "offer_type": "free_content"
+  },
+  {
+   "id": "gog-free",
+   "name": "GOG free games",
+   "provider": "GOG (CD Projekt)",
+   "category": "Games & Media",
+   "regions": [
+    "EU",
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Rotating free DRM-free games",
+   "url": "https://www.gog.com/en",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Giveaways rotate; claim into account to keep.",
+   "offer_type": "free_content"
+  },
+  {
+   "id": "vk-play",
+   "name": "VK Play free games",
+   "provider": "VK",
+   "category": "Games & Media",
+   "regions": [
+    "RU_CIS"
+   ],
+   "tier": "A",
+   "value_label": "Free-to-play catalog",
+   "url": "https://vkplay.ru/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "VK account/phone may be required; regional restrictions apply.",
+   "offer_type": "free_content"
+  },
+  {
+   "id": "dmm-games",
+   "name": "DMM GAMES free titles",
+   "provider": "DMM",
+   "category": "Games & Media",
+   "regions": [
+    "JP"
+   ],
+   "tier": "A",
+   "value_label": "Free-to-play Japanese titles",
+   "url": "https://games.dmm.com/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Japan-focused; some content and payments are region-locked.",
+   "offer_type": "free_content"
+  },
+  {
+   "id": "figma-free",
+   "name": "Figma Starter",
+   "provider": "Figma",
+   "category": "Design & Video",
+   "regions": [
+    "GLOBAL",
+    "US"
+   ],
+   "tier": "A",
+   "value_label": "Free design files with limits",
+   "url": "https://www.figma.com/pricing/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "File/page limits on Starter plan.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "canva-free",
+   "name": "Canva Free",
+   "provider": "Canva",
+   "category": "Design & Video",
+   "regions": [
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Free editor and template library",
+   "url": "https://www.canva.com/pricing/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 403,
+   "checked_at": "2026-12-25",
+   "notes": "Premium assets are watermarked/paid. Site returned 403 to automated check (bot wall), URL is official.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "photopea",
+   "name": "Photopea free editor",
+   "provider": "Photopea",
+   "category": "Design & Video",
+   "regions": [
+    "EU",
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Free Photoshop-like editor in browser",
+   "url": "https://www.photopea.com/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Ad-supported; no signup needed to edit.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "pixso",
+   "name": "Pixso free plan",
+   "provider": "Pixso",
+   "category": "Design & Video",
+   "regions": [
+    "CN"
+   ],
+   "tier": "A",
+   "value_label": "Free collaborative design tool",
+   "url": "https://pixso.cn/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Mainland phone signup is common.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "penpot",
+   "name": "Penpot free / open source",
+   "provider": "Penpot",
+   "category": "Design & Video",
+   "regions": [
+    "EU",
+    "GLOBAL"
+   ],
+   "tier": "S",
+   "value_label": "Free hosted plan and self-hosting",
+   "url": "https://penpot.app/pricing",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Open source; self-host to avoid hosted limits.",
+   "offer_type": "free_forever"
+  },
+  {
+   "id": "khan-academy",
+   "name": "Khan Academy",
+   "provider": "Khan Academy",
+   "category": "Education / Student",
+   "regions": [
+    "US",
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Free lessons K-12 through early college",
+   "url": "https://www.khanacademy.org/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Nonprofit; no card, no upsell wall for core content.",
+   "offer_type": "free_content"
+  },
+  {
+   "id": "nhk-japanese",
+   "name": "NHK World Learn Japanese",
+   "provider": "NHK",
+   "category": "Education / Student",
+   "regions": [
+    "JP",
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Free Japanese lessons and audio",
+   "url": "https://www.nhk.or.jp/lesson/en/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Redirects to NHK World lesson pages.",
+   "offer_type": "free_content"
+  },
+  {
+   "id": "gumroad",
+   "name": "Gumroad sell with no upfront fee",
+   "provider": "Gumroad",
+   "category": "Creator Perks",
+   "regions": [
+    "US",
+    "GLOBAL"
+   ],
+   "tier": "C",
+   "value_label": "No monthly fee; cut per sale",
+   "url": "https://gumroad.com/pricing",
+   "card_required": false,
+   "kyc_required": true,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Payout identity/tax verification required; per-sale fee applies.",
+   "offer_type": "revenue_share"
+  },
+  {
+   "id": "kofi",
+   "name": "Ko-fi free page",
+   "provider": "Ko-fi",
+   "category": "Creator Perks",
+   "regions": [
+    "EU",
+    "GLOBAL"
+   ],
+   "tier": "C",
+   "value_label": "Free tip/shop page; fees on some features",
+   "url": "https://ko-fi.com/",
+   "card_required": false,
+   "kyc_required": true,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 403,
+   "checked_at": "2026-12-25",
+   "notes": "Payouts run through payment providers with their own KYC. Site returned 403 to automated check (bot wall), URL is official.",
+   "offer_type": "revenue_share"
+  },
+  {
+   "id": "bilibili-creator",
+   "name": "Bilibili creator program",
+   "provider": "Bilibili",
+   "category": "Creator Perks",
+   "regions": [
+    "CN"
+   ],
+   "tier": "C",
+   "value_label": "Free upload and creator incentives",
+   "url": "https://member.bilibili.com/",
+   "card_required": false,
+   "kyc_required": true,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Mainland real-name verification required for monetization.",
+   "offer_type": "revenue_share"
+  },
+  {
+   "id": "boosty",
+   "name": "Boosty creator page",
+   "provider": "Boosty",
+   "category": "Creator Perks",
+   "regions": [
+    "RU_CIS"
+   ],
+   "tier": "C",
+   "value_label": "Free page; commission per payment",
+   "url": "https://boosty.to/",
+   "card_required": false,
+   "kyc_required": true,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Payout identity checks and regional payout limits apply.",
+   "offer_type": "revenue_share"
+  },
+  {
+   "id": "hotmart",
+   "name": "Hotmart sell digital products",
+   "provider": "Hotmart",
+   "category": "Creator Perks",
+   "regions": [
+    "LATAM",
+    "GLOBAL"
+   ],
+   "tier": "C",
+   "value_label": "No upfront fee; commission per sale",
+   "url": "https://hotmart.com/en",
+   "card_required": false,
+   "kyc_required": true,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Identity/tax verification for payouts; strong LATAM buyer base.",
+   "offer_type": "revenue_share"
+  },
+  {
+   "id": "niconico",
+   "name": "Niconico free account",
+   "provider": "Dwango",
+   "category": "Creator Perks",
+   "regions": [
+    "JP"
+   ],
+   "tier": "A",
+   "value_label": "Free video posting and viewing",
+   "url": "https://www.nicovideo.jp/",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Premium upsells exist; core posting is free.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "altare-always-free",
+   "name": "Altare Always Free",
+   "provider": "Altare",
+   "category": "Cloud & Servers",
+   "regions": [
+    "GLOBAL"
+   ],
+   "tier": "S",
+   "value_label": "Always Free app hosting",
+   "url": "https://altare.global",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Always Free tier; fair-use and account verification apply.",
+   "offer_type": "free_forever"
+  },
+  {
+   "id": "neon-free-postgres",
+   "name": "Neon Free Postgres",
+   "provider": "Neon",
+   "category": "Cloud & Servers",
+   "regions": [
+    "GLOBAL"
+   ],
+   "tier": "A",
+   "value_label": "Free Postgres tier",
+   "url": "https://neon.tech/pricing",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Free plan limits apply; verify current storage/compute caps.",
+   "offer_type": "free_tier"
+  },
+  {
+   "id": "modal-credits",
+   "name": "Modal $30/mo credits",
+   "provider": "Modal",
+   "category": "AI & APIs",
+   "regions": [
+    "GLOBAL"
+   ],
+   "tier": "B",
+   "value_label": "$30/mo starter credits",
+   "url": "https://modal.com/pricing",
+   "card_required": false,
+   "kyc_required": false,
+   "expires_at": null,
+   "claim_window_days": null,
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "notes": "Starter credits per pricing page; verify eligibility and caps.",
+   "offer_type": "credits"
+  }
+ ],
+ "dead_offers": [
+  {
+   "id": "mistral-free-tier",
+   "name": "Mistral La Plateforme free/Experiment tier (as originally launched)",
+   "provider": "Mistral AI",
+   "category": "AI & APIs",
+   "regions": [
+    "EU",
+    "GLOBAL"
+   ],
+   "url": "https://console.mistral.ai/",
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "status": "dead_or_changed",
+   "notes": "Original free-tier terms changed (plans, rate limits and data-use conditions). Do not promise a no-card free API from old guides; verify current plan terms in the console."
+  },
+  {
+   "id": "github-models",
+   "name": "GitHub Models marketplace playground",
+   "provider": "GitHub",
+   "category": "AI & APIs",
+   "regions": [
+    "GLOBAL",
+    "US"
+   ],
+   "url": "https://github.com/marketplace/models",
+   "http_status": 404,
+   "checked_at": "2026-12-25",
+   "status": "dead_or_changed",
+   "notes": "Marketplace Models URL returned HTTP 404 on check date; the free playground route from older guides no longer resolves there. Verify any successor before linking."
+  },
+  {
+   "id": "huggingface-inference-free",
+   "name": "Hugging Face free Inference API credits (old allowance)",
+   "provider": "Hugging Face",
+   "category": "AI & APIs",
+   "regions": [
+    "GLOBAL",
+    "EU"
+   ],
+   "url": "https://huggingface.co/pricing",
+   "http_status": 200,
+   "checked_at": "2026-12-25",
+   "status": "dead_or_changed",
+   "notes": "Free inference credit allowance was sharply reduced versus older guides, with paid plans pushed instead. Treat old 'free HF inference' claims as stale; check current pricing page."
+  }
+ ],
+ "tier_grades": {
+  "S": "Free forever, no card, no KYC",
+  "A": "Free tier or free content, no card, no KYC",
+  "B": "Credits/trial, or card/KYC required",
+  "C": "Revenue share / commission, not a straight freebie"
+ }
+}
