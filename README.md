@@ -1,9 +1,11 @@
 # Global Freebie Radar
 
+**Live site: https://global-freebie-radar.pages.dev/**
+
 Real free tiers, credits and free content worldwide — official links only,
 card/KYC traps labeled, dead offers kept on record.
 
-47 offers across AI & APIs, Cloud & Servers, Dev Tools, SaaS & Productivity, Domains & Email, Courses & Certs, Games & Media, Design & Video, Education / Student, Creator Perks, covering GLOBAL, US, EU, CN, JP,
+50 offers across AI & APIs, Cloud & Servers, Dev Tools, SaaS & Productivity, Domains & Email, Courses & Certs, Games & Media, Design & Video, Education / Student, Creator Perks, covering GLOBAL, US, EU, CN, JP,
 RU_CIS, MEA and LATAM. UI in English, 中文, 日本語 and Русский.
 
 ## Use it
