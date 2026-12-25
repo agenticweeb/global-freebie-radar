@@ -1,0 +1,51 @@
+{
+  "schema": "global-freebie-radar/dead-offers/1",
+  "checked_at": "2026-12-25",
+  "dead_offers": [
+    {
+      "id": "mistral-free-tier",
+      "name": "Mistral La Plateforme free/Experiment tier (as originally launched)",
+      "provider": "Mistral AI",
+      "category": "AI & APIs",
+      "regions": [
+        "EU",
+        "GLOBAL"
+      ],
+      "url": "https://console.mistral.ai/",
+      "http_status": 200,
+      "checked_at": "2026-12-25",
+      "status": "dead_or_changed",
+      "notes": "Original free-tier terms changed (plans, rate limits and data-use conditions). Do not promise a no-card free API from old guides; verify current plan terms in the console."
+    },
+    {
+      "id": "github-models",
+      "name": "GitHub Models marketplace playground",
+      "provider": "GitHub",
+      "category": "AI & APIs",
+      "regions": [
+        "GLOBAL",
+        "US"
+      ],
+      "url": "https://github.com/marketplace/models",
+      "http_status": 404,
+      "checked_at": "2026-12-25",
+      "status": "dead_or_changed",
+      "notes": "Marketplace Models URL returned HTTP 404 on check date; the free playground route from older guides no longer resolves there. Verify any successor before linking."
+    },
+    {
+      "id": "huggingface-inference-free",
+      "name": "Hugging Face free Inference API credits (old allowance)",
+      "provider": "Hugging Face",
+      "category": "AI & APIs",
+      "regions": [
+        "GLOBAL",
+        "EU"
+      ],
+      "url": "https://huggingface.co/pricing",
+      "http_status": 200,
+      "checked_at": "2026-12-25",
+      "status": "dead_or_changed",
+      "notes": "Free inference credit allowance was sharply reduced versus older guides, with paid plans pushed instead. Treat old 'free HF inference' claims as stale; check current pricing page."
+    }
+  ]
+}
