@@ -1,7 +1,7 @@
 {
   "schema": "global-freebie-radar/1",
   "generated_at": "2026-12-25",
-  "checked_at": "2026-12-25",
+  "checked_at": "2026-12-26",
   "categories": [
     "AI & APIs",
     "Cloud & Servers",
@@ -47,7 +47,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Free tier not offered in every country; check supported regions. Billing raises limits.",
       "offer_type": "free_tier"
     },
@@ -67,7 +67,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Open-weight models; strict rate limits on free tier.",
       "offer_type": "free_tier"
     },
@@ -87,7 +87,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Filter max price $0. Per-model data policies differ; read before sending private data.",
       "offer_type": "free_tier"
     },
@@ -108,7 +108,7 @@
       "expires_at": null,
       "claim_window_days": 90,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Quota windows and account verification differ for mainland vs international accounts; verify in console.",
       "offer_type": "credits"
     },
@@ -128,7 +128,7 @@
       "expires_at": null,
       "claim_window_days": 60,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Russian billing/identity checks; payment and access limits apply outside RU/CIS.",
       "offer_type": "credits"
     },
@@ -148,7 +148,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Generous free plan; CPU and request caps apply.",
       "offer_type": "free_tier"
     },
@@ -168,7 +168,7 @@
       "expires_at": null,
       "claim_window_days": 30,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Card and identity verification required despite $0 Always Free tier. Trial credits expire in 30 days.",
       "offer_type": "credits"
     },
@@ -189,7 +189,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Payment method and verification required; trial lengths vary by product.",
       "offer_type": "free_trial"
     },
@@ -209,7 +209,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Mainland real-name verification for most services.",
       "offer_type": "free_tier"
     },
@@ -230,7 +230,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Free web services spin down when idle.",
       "offer_type": "free_tier"
     },
@@ -251,7 +251,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Hobby terms restrict commercial use.",
       "offer_type": "free_tier"
     },
@@ -272,7 +272,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Private-repo and Actions limits on free plan.",
       "offer_type": "free_forever"
     },
@@ -293,7 +293,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Anti-abuse checks may ask for phone or card verification on some signups.",
       "offer_type": "free_tier"
     },
@@ -313,7 +313,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Real-name rules apply to some publishing features in mainland China.",
       "offer_type": "free_tier"
     },
@@ -334,7 +334,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Small event quota; one user class limits.",
       "offer_type": "free_tier"
     },
@@ -355,7 +355,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Guest and history limits on free plan.",
       "offer_type": "free_tier"
     },
@@ -376,7 +376,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Free-plan user and storage limits have tightened over time; check current caps.",
       "offer_type": "free_tier"
     },
@@ -396,7 +396,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Enterprise verification unlocks more; mainland phone signup is common.",
       "offer_type": "free_tier"
     },
@@ -416,7 +416,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 403,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Business/KYC verification required to go live in supported African markets. Site returned 403 to automated check (bot wall), URL is official.",
       "offer_type": "revenue_share"
     },
@@ -436,7 +436,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Local account and identity verification per LATAM country.",
       "offer_type": "revenue_share"
     },
@@ -457,7 +457,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Subdomain, not a registrable domain. Manual approval can take a while.",
       "offer_type": "free_forever"
     },
@@ -477,7 +477,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "For developers' personal sites; reviewed pull request required.",
       "offer_type": "free_forever"
     },
@@ -497,7 +497,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "JavaScript projects only; reviewed pull request required.",
       "offer_type": "free_forever"
     },
@@ -517,7 +517,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Subdomain for dynamic IP, not a full domain.",
       "offer_type": "free_forever"
     },
@@ -538,7 +538,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Donation-supported; certificates are free.",
       "offer_type": "free_content"
     },
@@ -559,7 +559,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Verified certificate on edX costs money; course itself is free.",
       "offer_type": "free_content"
     },
@@ -579,7 +579,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Some courses and certificates are paid; filter by free.",
       "offer_type": "free_content"
     },
@@ -599,7 +599,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Mostly Japanese-language courses; certificates may cost.",
       "offer_type": "free_content"
     },
@@ -619,7 +619,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Most of the catalog is paid; only marked classes are free.",
       "offer_type": "free_content"
     },
@@ -640,7 +640,7 @@
       "expires_at": null,
       "claim_window_days": 7,
       "http_status": 403,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Claim window rotates weekly. Store returned 403 to automated check (bot wall), URL is official. Regional availability varies.",
       "offer_type": "free_content"
     },
@@ -660,7 +660,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Creator-set pricing; filter price $0.",
       "offer_type": "free_content"
     },
@@ -681,7 +681,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Giveaways rotate; claim into account to keep.",
       "offer_type": "free_content"
     },
@@ -701,7 +701,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "VK account/phone may be required; regional restrictions apply.",
       "offer_type": "free_content"
     },
@@ -721,7 +721,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Japan-focused; some content and payments are region-locked.",
       "offer_type": "free_content"
     },
@@ -742,7 +742,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "File/page limits on Starter plan.",
       "offer_type": "free_tier"
     },
@@ -762,7 +762,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 403,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Premium assets are watermarked/paid. Site returned 403 to automated check (bot wall), URL is official.",
       "offer_type": "free_tier"
     },
@@ -783,7 +783,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Ad-supported; no signup needed to edit.",
       "offer_type": "free_tier"
     },
@@ -803,7 +803,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Mainland phone signup is common.",
       "offer_type": "free_tier"
     },
@@ -824,7 +824,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Open source; self-host to avoid hosted limits.",
       "offer_type": "free_forever"
     },
@@ -845,7 +845,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Nonprofit; no card, no upsell wall for core content.",
       "offer_type": "free_content"
     },
@@ -866,7 +866,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Redirects to NHK World lesson pages.",
       "offer_type": "free_content"
     },
@@ -887,7 +887,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Payout identity/tax verification required; per-sale fee applies.",
       "offer_type": "revenue_share"
     },
@@ -908,7 +908,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Payouts run through payment providers with their own KYC. Site returned 403 to automated check (bot wall), URL is official.",
       "offer_type": "revenue_share"
     },
@@ -928,7 +928,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Mainland real-name verification required for monetization.",
       "offer_type": "revenue_share"
     },
@@ -948,7 +948,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Payout identity checks and regional payout limits apply.",
       "offer_type": "revenue_share"
     },
@@ -969,7 +969,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Identity/tax verification for payouts; strong LATAM buyer base.",
       "offer_type": "revenue_share"
     },
@@ -989,7 +989,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Premium upsells exist; core posting is free.",
       "offer_type": "free_tier"
     },
@@ -1009,7 +1009,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Always Free tier; fair-use and account verification apply.",
       "offer_type": "free_forever"
     },
@@ -1029,7 +1029,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Free plan limits apply; verify current storage/compute caps.",
       "offer_type": "free_tier"
     },
@@ -1049,7 +1049,7 @@
       "expires_at": null,
       "claim_window_days": null,
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "notes": "Starter credits per pricing page; verify eligibility and caps.",
       "offer_type": "credits"
     }
@@ -1066,7 +1066,7 @@
       ],
       "url": "https://console.mistral.ai/",
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "status": "dead_or_changed",
       "notes": "Original free-tier terms changed (plans, rate limits and data-use conditions). Do not promise a no-card free API from old guides; verify current plan terms in the console."
     },
@@ -1081,7 +1081,7 @@
       ],
       "url": "https://github.com/marketplace/models",
       "http_status": 404,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "status": "dead_or_changed",
       "notes": "Marketplace Models URL returned HTTP 404 on check date; the free playground route from older guides no longer resolves there. Verify any successor before linking."
     },
@@ -1096,7 +1096,7 @@
       ],
       "url": "https://huggingface.co/pricing",
       "http_status": 200,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "status": "dead_or_changed",
       "notes": "Free inference credit allowance was sharply reduced versus older guides, with paid plans pushed instead. Treat old 'free HF inference' claims as stale; check current pricing page."
     }
