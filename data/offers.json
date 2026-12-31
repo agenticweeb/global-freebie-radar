@@ -659,7 +659,7 @@
       "kyc_required": false,
       "expires_at": null,
       "claim_window_days": null,
-      "http_status": 429,
+      "http_status": 200,
       "checked_at": "2026-12-31",
       "notes": "Creator-set pricing; filter price $0.",
       "offer_type": "free_content"
